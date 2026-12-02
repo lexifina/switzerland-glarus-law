@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:02:02Z",
+ "generated": "2026-12-02T06:35:23Z",
  "latest": {
   "lexwork-glarus|switzerland/glarus/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 448,
     "source_in_scope": 448
    },
-   "check_id": "ch-lexwork-glarus-20261201T061430Z",
+   "check_id": "ch-lexwork-glarus-20261202T055712Z",
    "commits": null,
    "corpus": "switzerland/glarus/acts",
    "error": null,
-   "finished": "2026-12-01T06:18:15Z",
+   "finished": "2026-12-02T05:59:58Z",
    "flags": [],
-   "gap": 6,
+   "gap": 3,
    "note": "gesetze.gl.ch: index of 489 acts (489 in force); held 448; 0 in force and in scope not held yet, 38 out of scope (land-use plans, concessions, directives, forms: as the builder), 3 published only as PDF; 64 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -37,7 +37,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 215,
+   "requests": 156,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "489 entries, 489 in force (gesetze.gl.ch)",
    "source": "lexwork-glarus",
-   "started": "2026-12-01T06:14:30Z",
+   "started": "2026-12-02T05:57:12Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 64,
-    "versions_checked": 198,
+    "versions_checked": 185,
     "versions_differ": 0
    }
   }
