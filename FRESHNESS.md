@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Glarus: Systematische Sammlung (gesetze.gl.ch) · `switzerland/glarus/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-03 05:54 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-04 05:55 UTC**.
 - Vorschriften hier: 448; aktuell gegenüber der Quelle: 448; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 64 der 448 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 8 (hier vorhanden, an der Quelle nicht mehr: 3, tritt später in Kraft: 5); ohne Grund: 0.
+- Nicht veröffentlicht: 6 (hier vorhanden, an der Quelle nicht mehr: 3, tritt später in Kraft: 3); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
