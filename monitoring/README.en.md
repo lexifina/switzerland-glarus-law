@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Glarus only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 05:53 UTC, Glarus: systematic collection (gesetze.gl.ch): 75 addresses read; 0 added, 0 changed, 0 removed; no change; 10 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 06:03 UTC, Glarus: systematic collection (gesetze.gl.ch): 72 addresses read; 0 added, 0 changed, 0 removed; no change; 6 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Glarus: systematic collection (gesetze.gl.ch)](https://gesetze.gl.ch/) | `<act>/` | daily | 2026-12-05 05:53 UTC | no change | watched |
+| [Glarus: systematic collection (gesetze.gl.ch)](https://gesetze.gl.ch/) | `<act>/` | daily | 2026-12-06 06:03 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:01](checks/2026-12.md#ch-lexwork-glarus-20261206t060139z) | lexwork-glarus | 72 | 0 | 0 | 0 | 6 (0) | no change | — |
 | [2026-12-05 05:51](checks/2026-12.md#ch-lexwork-glarus-20261205t055142z) | lexwork-glarus | 75 | 0 | 0 | 0 | 10 (0) | no change | — |
 | [2026-12-04 05:54](checks/2026-12.md#ch-lexwork-glarus-20261204t055413z) | lexwork-glarus | 72 | 0 | 0 | 0 | 6 (0) | no change | — |
 | [2026-12-03 05:52](checks/2026-12.md#ch-lexwork-glarus-20261203t055247z) | lexwork-glarus | 75 | 0 | 0 | 0 | 8 (0) | no change | — |
