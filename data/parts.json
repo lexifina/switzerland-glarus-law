@@ -492,6 +492,12 @@
     "viii-e-21-8-ivse"
    ],
    "sha256": "2f20786d736ed238fd19c416914eef4cc2c431cb9b06f8956828a8383a3f8244"
+  },
+  "95-watch-20261207-001.json": {
+   "acts": [
+    "i-c-3-2"
+   ],
+   "sha256": "e380560ed591100c0f4d1efad53d983dfd4f6d6faa317ac80673f63439e73740"
   }
  },
  "schema": 1
