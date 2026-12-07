@@ -1,6 +1,6 @@
 # How this repository was made (Glarus)
 
-This file is written by the build on 2026-11-25, the day the source data was retrieved.
+This file is written by the build on 2026-12-07, the day the source data was retrieved.
 
 ## Sources
 
@@ -101,7 +101,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `viii-d-22-1-eg-uvg` | Einführungsgesetz zum Bundesgesetz über die Unfallversicherung | 2 | 2009-05-03 to 2014-09-01 |
 | `viii-d-112-1` | Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung | 2 | 2012-01-01 to 2014-09-01 |
 | `viii-e-21-3-sozialhilfegesetz-shg` | Gesetz über die öffentliche Sozialhilfe | 7 | 2013-01-01 to 2025-01-01 |
-| `i-c-3-2` | Verordnung über den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige | 2 | 2006-05-07 to 2014-09-01 |
+| `i-c-3-2` | Verordnung über den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige | 3 | 2006-05-07 to 2026-12-01 |
 | `i-c-12-4-kantonale-burgerrechtsverordnung-kbuv` | Verordnung zum Kantonalen Bürgerrechtsgesetz | 1 | 2018-01-01 to 2018-01-01 |
 | `i-c-21-3` | Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz | 2 | 2014-09-01 to 2015-10-01 |
 | `i-c-23-3-vo-eg-aug-asylg` | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz | 4 | 2011-02-01 to 2019-03-01 |
@@ -463,21 +463,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `viii-d-21-8` | Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung | 2 | 2019-01-01 to 2022-01-01 |
 | `viii-e-21-8-ivse` | Interkantonale Vereinbarung für soziale Einrichtungen | 2 | 2008-01-01 to 2020-06-01 |
 
-The build made 976 commits:
+The build made 977 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 160 | baseline texts where the record starts |
-| 816 | named laws, court decisions and treaties |
+| 817 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 15 commits on the branch `zukunft`: laws not yet in force on 2026-11-25.
+- 15 commits on the branch `zukunft`: laws not yet in force on 2026-12-07.
 - 10 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 1405 laws in the record.
-- 1915 tags.
+- 1406 laws in the record.
+- 1917 tags.
 
 ## Dates
 
@@ -489,7 +489,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `a44c50d3116c45a5c00696de1aee2e4919b21b64fb44e560836b235dc3bce313` (10097667 bytes).
+- Corpus: sha256 `9efb1a20087f380a496a147ec0cc6e6b1a6208f7244adf3eabae07c00b657ca5` (10109043 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

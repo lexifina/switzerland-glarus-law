@@ -3473,16 +3473,25 @@
      "text_as_of": null,
      "units": 10,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/I%20C%2F3%2F2/versions/690",
-     "sha256": "b50a8742a9b6140f4c04ecb3ecaf9993bfca2ab36e1833eb9f4c001fbe95feff"
+     "sha256": "fe84c3fcfea8a163109175bcfeeaab979aa6bf4a56ef0bbc0f386f039e6293b9"
     },
     {
      "from": "2014-09-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 10,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/I%20C%2F3%2F2/versions/1575",
+     "sha256": "6eadc6731d520bbbbcab52a48a523fa98f71466e8928ed21e73dde363fa5f8d8"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 10,
+     "units": 9,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/I%20C%2F3%2F2",
-     "sha256": "ca6e6ef3c4999519faa38a5637f4a9f13b3acc34251ed23af437c4708d3de88e"
+     "sha256": "e8d1379f74d77aeeba43fe1f9f01c3dbdaa2161e1f937890bce6a33d469d3011"
     }
    ]
   },
