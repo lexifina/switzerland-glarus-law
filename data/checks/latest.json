@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:32:43Z",
+ "generated": "2026-12-07T06:28:08Z",
  "latest": {
   "lexwork-glarus|switzerland/glarus/acts": {
    "attempt": 1,
@@ -14,49 +14,67 @@
    },
    "census": {
     "checked": 64,
-    "current": 448,
+    "current": 447,
     "gone": 0,
     "held": 448,
     "not_at_source": 3,
     "out_of_scope": 38,
-    "pending": 0,
+    "pending": 1,
     "repo": 448,
     "source_in_scope": 448
    },
-   "check_id": "ch-lexwork-glarus-20261206T060139Z",
-   "commits": null,
+   "check_id": "ch-lexwork-glarus-20261207T055510Z",
+   "commits": {
+    "count": 2,
+    "from": "f74cc6adedb993d3577cf53bd22354e62e9f0830",
+    "to": "fe18b7fadab49368851a6c2f015f9800750590b1"
+   },
    "corpus": "switzerland/glarus/acts",
    "error": null,
-   "finished": "2026-12-06T06:03:04Z",
+   "finished": "2026-12-07T05:57:07Z",
    "flags": [],
-   "gap": 6,
+   "gap": 10,
    "note": "gesetze.gl.ch: index of 489 acts (489 in force); held 448; 0 in force and in scope not held yet, 38 out of scope (land-use plans, concessions, directives, forms: as the builder), 3 published only as PDF; 64 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "I C/3/2"
+    ],
     "removed": []
    },
-   "requests": 72,
+   "requests": 73,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "I C/3/2"
+    ],
     "removed": []
    },
    "snapshot": "489 entries, 489 in force (gesetze.gl.ch)",
    "source": "lexwork-glarus",
-   "started": "2026-12-06T06:01:39Z",
+   "started": "2026-12-07T05:55:10Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "i-c-3-2"
+     ],
+     "new_acts": []
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [],
+    "parts": [
+     "95-watch-20261207-001.json"
+    ],
     "pdf_only": 0,
-    "re_read": 0,
+    "re_read": 1,
     "unreadable": 0
    },
    "verify": {
@@ -68,7 +86,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 64,
-    "versions_checked": 159,
+    "versions_checked": 168,
     "versions_differ": 0
    }
   }
