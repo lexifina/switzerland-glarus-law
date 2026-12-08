@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Glarus only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:57 UTC, Glarus: systematic collection (gesetze.gl.ch): 73 addresses read; 0 added, 1 changed, 0 removed; changes found; 10 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 05:59 UTC, Glarus: systematic collection (gesetze.gl.ch): 77 addresses read; 0 added, 0 changed, 0 removed; no change; 10 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Glarus: systematic collection (gesetze.gl.ch)](https://gesetze.gl.ch/) | `<act>/` | daily | 2026-12-07 05:57 UTC | changes found | watched |
+| [Glarus: systematic collection (gesetze.gl.ch)](https://gesetze.gl.ch/) | `<act>/` | daily | 2026-12-08 05:59 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:57](checks/2026-12.md#ch-lexwork-glarus-20261208t055740z) | lexwork-glarus | 77 | 0 | 0 | 0 | 10 (0) | no change | — |
 | [2026-12-07 05:55](checks/2026-12.md#ch-lexwork-glarus-20261207t055510z) | lexwork-glarus | 73 | 0 | 1 | 0 | 10 (0) | changes found | [2](https://github.com/lexifina/switzerland-glarus-law/compare/f74cc6adedb9...fe18b7fadab4) |
 | [2026-12-06 06:01](checks/2026-12.md#ch-lexwork-glarus-20261206t060139z) | lexwork-glarus | 72 | 0 | 0 | 0 | 6 (0) | no change | — |
 | [2026-12-05 05:51](checks/2026-12.md#ch-lexwork-glarus-20261205t055142z) | lexwork-glarus | 75 | 0 | 0 | 0 | 10 (0) | no change | — |
