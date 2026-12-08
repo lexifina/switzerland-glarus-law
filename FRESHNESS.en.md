@@ -8,8 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Glarus: systematic collection (gesetze.gl.ch) · `switzerland/glarus/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 05:57 UTC**.
-- Acts held here: 448; current at the source: 447; changed at the source since the version held here: 1; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-08 05:59 UTC**.
+- Acts held here: 448; current at the source: 448; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 64 of the 448 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 10 (held here, no longer at the source: 3, in force later: 7); with no reason: 0.
 
