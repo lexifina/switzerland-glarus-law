@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Glarus: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-08 05:59 UTC, Glarus: Systematische Sammlung (gesetze.gl.ch): 77 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 10 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-09 15:54 UTC, Glarus: Systematische Sammlung (gesetze.gl.ch): 73 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 4 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Glarus: Systematische Sammlung (gesetze.gl.ch)](https://gesetze.gl.ch/) | `<act>/` | täglich | 2026-12-08 05:59 UTC | keine Änderung | beobachtet |
+| [Glarus: Systematische Sammlung (gesetze.gl.ch)](https://gesetze.gl.ch/) | `<act>/` | täglich | 2026-12-09 15:54 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:52](checks/2026-12.md#ch-lexwork-glarus-20261209t155251z) | lexwork-glarus | 73 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
 | [2026-12-08 05:57](checks/2026-12.md#ch-lexwork-glarus-20261208t055740z) | lexwork-glarus | 77 | 0 | 0 | 0 | 10 (0) | keine Änderung | — |
 | [2026-12-07 05:55](checks/2026-12.md#ch-lexwork-glarus-20261207t055510z) | lexwork-glarus | 73 | 0 | 1 | 0 | 10 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-glarus-law/compare/f74cc6adedb9...fe18b7fadab4) |
 | [2026-12-06 06:01](checks/2026-12.md#ch-lexwork-glarus-20261206t060139z) | lexwork-glarus | 72 | 0 | 0 | 0 | 6 (0) | keine Änderung | — |
