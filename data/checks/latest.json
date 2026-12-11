@@ -1,43 +1,25 @@
 {
- "generated": "2026-12-10T00:54:22Z",
+ "generated": "2026-12-11T15:08:34Z",
  "latest": {
   "lexwork-glarus|switzerland/glarus/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 64,
-    "current": 448,
-    "gone": 0,
-    "held": 448,
-    "not_at_source": 3,
-    "out_of_scope": 38,
-    "pending": 0,
-    "repo": 448,
-    "source_in_scope": 448
-   },
-   "check_id": "ch-lexwork-glarus-20261210T002057Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-glarus-20261211T150633Z",
    "commits": null,
    "corpus": "switzerland/glarus/acts",
-   "error": null,
-   "finished": "2026-12-10T00:22:26Z",
+   "error": "RuntimeError: switzerland-glarus-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:34Z",
    "flags": [],
-   "gap": 12,
-   "note": "gesetze.gl.ch: index of 489 acts (489 in force); held 448; 0 in force and in scope not held yet, 38 out of scope (land-use plans, concessions, directives, forms: as the builder), 3 published only as PDF; 64 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 76,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -45,32 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "489 entries, 489 in force (gesetze.gl.ch)",
+   "snapshot": null,
    "source": "lexwork-glarus",
-   "started": "2026-12-10T00:20:57Z",
+   "started": "2026-12-11T15:06:33Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [],
-    "held": 448,
-    "method": "each act compared this check (64 of 448: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from gesetze.gl.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": true,
-    "swept": 64,
-    "versions_checked": 134,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
