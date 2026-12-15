@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T15:09:21Z",
+ "generated": "2026-12-15T15:08:48Z",
  "latest": {
   "lexwork-glarus|switzerland/glarus/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-glarus-20261214T150648Z",
+   "check_id": "ch-lexwork-glarus-20261215T150635Z",
    "commits": null,
    "corpus": "switzerland/glarus/acts",
    "error": "RuntimeError: switzerland-glarus-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-14T15:06:52Z",
+   "finished": "2026-12-15T15:06:38Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-glarus",
-   "started": "2026-12-14T15:06:48Z",
+   "started": "2026-12-15T15:06:35Z",
    "unexplained": 0,
    "verify": null
   }
