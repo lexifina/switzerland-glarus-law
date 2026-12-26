@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Glarus: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, Glarus: Systematische Sammlung (gesetze.gl.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:24 UTC, Glarus: Systematische Sammlung (gesetze.gl.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-glarus-20261226t212446z) | lexwork-glarus | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-glarus-20261223t080925z) | lexwork-glarus | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-glarus-20261223t052003z) | lexwork-glarus | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-glarus-20261222t150705z) | lexwork-glarus | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-glarus-20261222t140943z) | lexwork-glarus | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-glarus-20261222t130921z) | lexwork-glarus | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,10 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 06:01](checks/2026-11.md#ch-lexwork-glarus-20261129t060140z) | lexwork-glarus | 173 | 0 | 0 | 0 | 6 (0) | keine Änderung | — |
 | [2026-11-28 06:08](checks/2026-11.md#ch-lexwork-glarus-20261128t060853z) | lexwork-glarus | 137 | 0 | 1 | 0 | 8 (0) | Änderungen gefunden | — |
 | [2026-11-27 06:14](checks/2026-11.md#ch-lexwork-glarus-20261127t061448z) | lexwork-glarus | 188 | 0 | 1 | 0 | 7 (0) | Änderungen gefunden | — |
-| [2026-11-26 06:21](checks/2026-11.md#ch-lexwork-glarus-20261126t062118z) | lexwork-glarus | 79 | 0 | 0 | 0 | 5 (0) | keine Änderung | — |
-| [2026-11-25 06:45](checks/2026-11.md#ch-lexwork-glarus-20261125t064513z) | lexwork-glarus | 255 | 129 | 0 | 0 | 5 (0) | Änderungen gefunden | [211](https://github.com/lexifina/switzerland-glarus-law/compare/0c2e59621dab...82f3b815ba98) |
-| [2026-11-24 14:44](checks/2026-11.md#ch-lexwork-glarus-20261124t144444z) | lexwork-glarus | 178 | 129 | 0 | 0 | 132 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-24 12:06](checks/2026-11.md#ch-lexwork-glarus-20261124t120603z) | lexwork-glarus | 279 | 132 | 1 | 0 | 139 (0) | die Prüfung ist fehlgeschlagen | — |
 
 ## Selbst prüfen
 
