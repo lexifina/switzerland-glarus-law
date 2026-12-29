@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "i-a-1-1",
-   "path": "i-a-1-1",
+   "path": "i/i-a-1-1",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Glarus",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "i-a-3-1",
-   "path": "i-a-3-1",
+   "path": "i/i-a-3-1",
    "id": "SBE keine Angabe",
    "eli": null,
    "title": "Gesetz betreffend die Feier der Näfelser Fahrt",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "i-c-12-2-kantonales-burgerrechtsgesetz-kbug",
-   "path": "i-c-12-2-kantonales-burgerrechtsgesetz-kbug",
+   "path": "i/i-c-12-2-kantonales-burgerrechtsgesetz-kbug",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Kantons- und Gemeindebürgerrecht",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "i-c-21-2-einfuhrungsgesetz-zum-registerharmonisierungsgesetz-eg-rhg",
-   "path": "i-c-21-2-einfuhrungsgesetz-zum-registerharmonisierungsgesetz-eg-rhg",
+   "path": "i/i-c-21-2-einfuhrungsgesetz-zum-registerharmonisierungsgesetz-eg-rhg",
    "id": "SBE SBE XI/2 159",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "i-c-23-2",
-   "path": "i-c-23-2",
+   "path": "i/i-c-23-2",
    "id": "SBE SBE X/7 474",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "i-d-22-2-gpr",
-   "path": "i-d-22-2-gpr",
+   "path": "i/i-d-22-2-gpr",
    "id": null,
    "eli": null,
    "title": "Gesetz über die politischen Rechte",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "i-d-23-1",
-   "path": "i-d-23-1",
+   "path": "i/i-d-23-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Eidesformeln",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "i-d-24-1-pubg",
-   "path": "i-d-24-1-pubg",
+   "path": "i/i-d-24-1-pubg",
    "id": "SBE N 37 2694",
    "eli": null,
    "title": "Publikationsgesetz",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "i-e-1-1-kantonales-gleichstellungsgesetz",
-   "path": "i-e-1-1-kantonales-gleichstellungsgesetz",
+   "path": "i/i-e-1-1-kantonales-gleichstellungsgesetz",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "i-f-1-idag",
-   "path": "i-f-1-idag",
+   "path": "i/i-f-1-idag",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "ii-a-3-2-regierungs-und-verwaltungsorganisationsgesetz-rvog",
-   "path": "ii-a-3-2-regierungs-und-verwaltungsorganisationsgesetz-rvog",
+   "path": "ii/ii-a-3-2-regierungs-und-verwaltungsorganisationsgesetz-rvog",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation des Regierungsrates und der Verwaltung",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "ii-a-5-1",
-   "path": "ii-a-5-1",
+   "path": "ii/ii-a-5-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die kantonale Schatzungskommission",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "ii-a-6-1-personalgesetz-pg",
-   "path": "ii-a-6-1-personalgesetz-pg",
+   "path": "ii/ii-a-6-1-personalgesetz-pg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Personalwesen",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "ii-e-2-gg",
-   "path": "ii-e-2-gg",
+   "path": "ii/ii-e-2-gg",
    "id": null,
    "eli": null,
    "title": "Gemeindegesetz",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "ii-f-2-staatshaftungsgesetz",
-   "path": "ii-f-2-staatshaftungsgesetz",
+   "path": "ii/ii-f-2-staatshaftungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "ii-h-1-dvg",
-   "path": "ii-h-1-dvg",
+   "path": "ii/ii-h-1-dvg",
    "id": "SBE SBE 2022 64",
    "eli": null,
    "title": "Gesetz über die digitale Verwaltung",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "iii-a-2-gog",
-   "path": "iii-a-2-gog",
+   "path": "iii/iii-a-2-gog",
    "id": null,
    "eli": null,
    "title": "Gerichtsorganisationsgesetz",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "iii-b-1-1-einfuhrungsgesetz-zum-zivilgesetzbuch-eg-zgb",
-   "path": "iii-b-1-1-einfuhrungsgesetz-zum-zivilgesetzbuch-eg-zgb",
+   "path": "iii/iii-b-1-1-einfuhrungsgesetz-zum-zivilgesetzbuch-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "iii-b-1-2",
-   "path": "iii-b-1-2",
+   "path": "iii/iii-b-1-2",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Freihaltung des Geländes zur Ausübung des Skisportes",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "iii-b-1-4",
-   "path": "iii-b-1-4",
+   "path": "iii/iii-b-1-4",
    "id": null,
    "eli": null,
    "title": "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "iii-b-2-1-einfuhrungsgesetz-zum-obligationenrecht-eg-or",
-   "path": "iii-b-2-1-einfuhrungsgesetz-zum-obligationenrecht-eg-or",
+   "path": "iii/iii-b-2-1-einfuhrungsgesetz-zum-obligationenrecht-eg-or",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "iii-b-3-1-beurkundungsgesetz",
-   "path": "iii-b-3-1-beurkundungsgesetz",
+   "path": "iii/iii-b-3-1-beurkundungsgesetz",
    "id": "SBE SBE X/5 264",
    "eli": null,
    "title": "Gesetz über Beurkundung und Beglaubigung",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "iii-d-1-eg-schkg",
-   "path": "iii-d-1-eg-schkg",
+   "path": "iii/iii-d-1-eg-schkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "iii-e-1-einfuhrungsgesetz-zum-schweizerischen-strafgesetzbuch-eg-stgb",
-   "path": "iii-e-1-einfuhrungsgesetz-zum-schweizerischen-strafgesetzbuch-eg-stgb",
+   "path": "iii/iii-e-1-einfuhrungsgesetz-zum-schweizerischen-strafgesetzbuch-eg-stgb",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Glarus",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "iii-g-1-verwaltungsrechtspflegegesetz",
-   "path": "iii-g-1-verwaltungsrechtspflegegesetz",
+   "path": "iii/iii-g-1-verwaltungsrechtspflegegesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verwaltungsrechtspflege",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "iii-i-1",
-   "path": "iii-i-1",
+   "path": "iii/iii-i-1",
    "id": null,
    "eli": null,
    "title": "Anwaltsgesetz des Kantons Glarus",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "iv-b-1-3-bildungsgesetz-big",
-   "path": "iv-b-1-3-bildungsgesetz-big",
+   "path": "iv/iv-b-1-3-bildungsgesetz-big",
    "id": null,
    "eli": null,
    "title": "Gesetz über Schule und Bildung",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "iv-b-1-13-kibg",
-   "path": "iv-b-1-13-kibg",
+   "path": "iv/iv-b-1-13-kibg",
    "id": "SBE SBE 2022 61",
    "eli": null,
    "title": "Kinderbetreuungsgesetz",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "iv-b-6-1-musikschulgesetz-msg",
-   "path": "iv-b-6-1-musikschulgesetz-msg",
+   "path": "iv/iv-b-6-1-musikschulgesetz-msg",
    "id": "SBE SBE X/7 482",
    "eli": null,
    "title": "Gesetz über die musikalische Bildung",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "iv-b-51-1-eg-bbg",
-   "path": "iv-b-51-1-eg-bbg",
+   "path": "iv/iv-b-51-1-eg-bbg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Berufsbildung",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "iv-d-1-1",
-   "path": "iv-d-1-1",
+   "path": "iv/iv-d-1-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung von Turnen und Sport",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "iv-e-1-1-stipendiengesetz",
-   "path": "iv-e-1-1-stipendiengesetz",
+   "path": "iv/iv-e-1-1-stipendiengesetz",
    "id": "SBE SBE XII/4 236",
    "eli": null,
    "title": "Gesetz über die Ausbildungs- und Schulgeldbeiträge",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "iv-f-1",
-   "path": "iv-f-1",
+   "path": "iv/iv-f-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des kulturellen Lebens",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "iv-g-1-1",
-   "path": "iv-g-1-1",
+   "path": "iv/iv-g-1-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Natur- und Heimatschutz",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "iv-g-3-2-kantonales-tierschutz-und-tierseuchengesetz-eg-zum-tschg-und-tsg",
-   "path": "iv-g-3-2-kantonales-tierschutz-und-tierseuchengesetz-eg-zum-tschg-und-tsg",
+   "path": "iv/iv-g-3-2-kantonales-tierschutz-und-tierseuchengesetz-eg-zum-tschg-und-tsg",
    "id": "SBE SBE XII/4 289",
    "eli": null,
    "title": "Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "ix-a-4-standortforderungsgesetz",
-   "path": "ix-a-4-standortforderungsgesetz",
+   "path": "ix/ix-a-4-standortforderungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Standortförderung",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "ix-b-21-1-ruhetagsgesetz",
-   "path": "ix-b-21-1-ruhetagsgesetz",
+   "path": "ix/ix-b-21-1-ruhetagsgesetz",
    "id": "SBE SBE XII/4 254",
    "eli": null,
    "title": "Gesetz über die öffentlichen Ruhetage",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "ix-b-22-1-gastgewerbegesetz-ggg",
-   "path": "ix-b-22-1-gastgewerbegesetz-ggg",
+   "path": "ix/ix-b-22-1-gastgewerbegesetz-ggg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "ix-b-24-1-kgg",
-   "path": "ix-b-24-1-kgg",
+   "path": "ix/ix-b-24-1-kgg",
    "id": null,
    "eli": null,
    "title": "Kantonales Geldspielgesetz",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "ix-b-25-1",
-   "path": "ix-b-25-1",
+   "path": "ix/ix-b-25-1",
    "id": "SBE SBE 2014 06",
    "eli": null,
    "title": "Gesetz über die Handels- und Gewerbetätigkeiten",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "ix-b-31-1-kantonalbankgesetz",
-   "path": "ix-b-31-1-kantonalbankgesetz",
+   "path": "ix/ix-b-31-1-kantonalbankgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Glarner Kantonalbank",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "ix-b-42-1",
-   "path": "ix-b-42-1",
+   "path": "ix/ix-b-42-1",
    "id": "SBE LB 2 201",
    "eli": null,
    "title": "Gesetz über den Bergbau",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "ix-c-1-1-tourismusentwicklungsgesetz-teg",
-   "path": "ix-c-1-1-tourismusentwicklungsgesetz-teg",
+   "path": "ix/ix-c-1-1-tourismusentwicklungsgesetz-teg",
    "id": null,
    "eli": null,
    "title": "Gesetz zur Entwicklung des Tourismus",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "ix-d-1-1-eg-lwg",
-   "path": "ix-d-1-1-eg-lwg",
+   "path": "ix/ix-d-1-1-eg-lwg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "ix-d-631-5",
-   "path": "ix-d-631-5",
+   "path": "ix/ix-d-631-5",
    "id": "SBE SBE I/2 57",
    "eli": null,
    "title": "Gesetz über die Bienenzucht und Bienenhaltung",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "ix-e-1-1",
-   "path": "ix-e-1-1",
+   "path": "ix/ix-e-1-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Wald",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "v-a-11-1-polg",
-   "path": "v-a-11-1-polg",
+   "path": "v/v-a-11-1-polg",
    "id": null,
    "eli": null,
    "title": "Polizeigesetz",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "v-c-1-1-brandschutzgesetz",
-   "path": "v-c-1-1-brandschutzgesetz",
+   "path": "v/v-c-1-1-brandschutzgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Brandschutz und die Feuerwehr",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "v-d-1-1-sachversicherungsgesetz-sachvg",
-   "path": "v-d-1-1-sachversicherungsgesetz-sachvg",
+   "path": "v/v-d-1-1-sachversicherungsgesetz-sachvg",
    "id": "SBE SBE XI/7 441",
    "eli": null,
    "title": "Gesetz über die Kantonale Sachversicherung Glarus",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "v-f-1",
-   "path": "v-f-1",
+   "path": "v/v-f-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Zivilschutz",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "v-g-1-bevolkerungsschutzgesetz-bevg-gl",
-   "path": "v-g-1-bevolkerungsschutzgesetz-bevg-gl",
+   "path": "v/v-g-1-bevolkerungsschutzgesetz-bevg-gl",
    "id": "SBE SBE XII/4 243",
    "eli": null,
    "title": "Gesetz über den Bevölkerungsschutz",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "v-h-1-kantonales-landesversorgungsgesetz-lvg",
-   "path": "v-h-1-kantonales-landesversorgungsgesetz-lvg",
+   "path": "v/v-h-1-kantonales-landesversorgungsgesetz-lvg",
    "id": "SBE SBE XII/4 250",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "vi-a-1-2-finanzhaushaltgesetz-fhg",
-   "path": "vi-a-1-2-finanzhaushaltgesetz-fhg",
+   "path": "vi/vi-a-1-2-finanzhaushaltgesetz-fhg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "vi-a-2-1-finanzausgleichsgesetz-fag",
-   "path": "vi-a-2-1-finanzausgleichsgesetz-fag",
+   "path": "vi/vi-a-2-1-finanzausgleichsgesetz-fag",
    "id": "SBE SBE XI/5 333",
    "eli": null,
    "title": "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "vi-c-1-1-stg",
-   "path": "vi-c-1-1-stg",
+   "path": "vi/vi-c-1-1-stg",
    "id": null,
    "eli": null,
    "title": "Steuergesetz",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "vi-e-31-1-kantonales-fischereigesetz",
-   "path": "vi-e-31-1-kantonales-fischereigesetz",
+   "path": "vi/vi-e-31-1-kantonales-fischereigesetz",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Fischerei",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "vi-e-211-1-kantonales-jagdgesetz",
-   "path": "vi-e-211-1-kantonales-jagdgesetz",
+   "path": "vi/vi-e-211-1-kantonales-jagdgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "vii-a-2-1-eg-geoinformationsgesetz-eg-geoig",
-   "path": "vii-a-2-1-eg-geoinformationsgesetz-eg-geoig",
+   "path": "vii/vii-a-2-1-eg-geoinformationsgesetz-eg-geoig",
    "id": "SBE SBE XI/5 342",
    "eli": null,
    "title": "Einführungsgesetz zum Geoinformationsgesetz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "vii-b-1-1-rbg",
-   "path": "vii-b-1-1-rbg",
+   "path": "vii/vii-b-1-1-rbg",
    "id": "SBE SBE XI/5 353",
    "eli": null,
    "title": "Raumentwicklungs- und Baugesetz",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "vii-b-6-1-walenseegesetz",
-   "path": "vii-b-6-1-walenseegesetz",
+   "path": "vii/vii-b-6-1-walenseegesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "vii-c-11-1",
-   "path": "vii-c-11-1",
+   "path": "vii/vii-c-11-1",
    "id": null,
    "eli": null,
    "title": "Strassengesetz",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "vii-c-11-8-kvwg",
-   "path": "vii-c-11-8-kvwg",
+   "path": "vii/vii-c-11-8-kvwg",
    "id": null,
    "eli": null,
    "title": "Kantonales Veloweggesetz",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "vii-d-3-1",
-   "path": "vii-d-3-1",
+   "path": "vii/vii-d-3-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "vii-d-4-1-kantonales-schifffahrtsgesetz",
-   "path": "vii-d-4-1-kantonales-schifffahrtsgesetz",
+   "path": "vii/vii-d-4-1-kantonales-schifffahrtsgesetz",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "vii-d-6-1-ovg",
-   "path": "vii-d-6-1-ovg",
+   "path": "vii/vii-d-6-1-ovg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den öffentlichen Verkehr",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "vii-d-11-1-eg-svg",
-   "path": "vii-d-11-1-eg-svg",
+   "path": "vii/vii-d-11-1-eg-svg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "vii-d-11-3",
-   "path": "vii-d-11-3",
+   "path": "vii/vii-d-11-3",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "vii-d-43-1",
-   "path": "vii-d-43-1",
+   "path": "vii/vii-d-43-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Besteuerung der Wasserfahrzeuge",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "vii-e-1-1-eng",
-   "path": "vii-e-1-1-eng",
+   "path": "vii/vii-e-1-1-eng",
    "id": null,
    "eli": null,
    "title": "Energiegesetz",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "viii-a-1-1-gesundheitsgesetz-gesg",
-   "path": "viii-a-1-1-gesundheitsgesetz-gesg",
+   "path": "viii/viii-a-1-1-gesundheitsgesetz-gesg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Gesundheitswesen",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "viii-a-1-5-pbg",
-   "path": "viii-a-1-5-pbg",
+   "path": "viii/viii-a-1-5-pbg",
    "id": "SBE SBE 2022 53",
    "eli": null,
    "title": "Pflege- und Betreuungsgesetz",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "viii-b-1-3-kantonales-umweltschutzgesetz-eg-usg",
-   "path": "viii-b-1-3-kantonales-umweltschutzgesetz-eg-usg",
+   "path": "viii/viii-b-1-3-kantonales-umweltschutzgesetz-eg-usg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "viii-b-21-1-einfuhrungsgesetz-zum-gewasserschutzgesetz-eg-gschg",
-   "path": "viii-b-21-1-einfuhrungsgesetz-zum-gewasserschutzgesetz-eg-gschg",
+   "path": "viii/viii-b-21-1-einfuhrungsgesetz-zum-gewasserschutzgesetz-eg-gschg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "viii-c-13-1",
-   "path": "viii-c-13-1",
+   "path": "viii/viii-c-13-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einigungsstelle",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "viii-c-21-1",
-   "path": "viii-c-21-1",
+   "path": "viii/viii-c-21-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "viii-c-33-2",
-   "path": "viii-c-33-2",
+   "path": "viii/viii-c-33-2",
    "id": null,
    "eli": null,
    "title": "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "viii-d-3-1",
-   "path": "viii-d-3-1",
+   "path": "viii/viii-d-3-1",
    "id": "SBE SBE IX/4 221",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Militärversicherung",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "viii-d-5-1",
-   "path": "viii-d-5-1",
+   "path": "viii/viii-d-5-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Familienzulagen",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "viii-d-6-1",
-   "path": "viii-d-6-1",
+   "path": "viii/viii-d-6-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "viii-d-6-4",
-   "path": "viii-d-6-4",
+   "path": "viii/viii-d-6-4",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "viii-d-7-1-geel",
-   "path": "viii-d-7-1-geel",
+   "path": "viii/viii-d-7-1-geel",
    "id": null,
    "eli": null,
    "title": "Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "viii-d-12-1",
-   "path": "viii-d-12-1",
+   "path": "viii/viii-d-12-1",
    "id": "SBE SBE XII/2 113",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "viii-d-13-1",
-   "path": "viii-d-13-1",
+   "path": "viii/viii-d-13-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "viii-d-21-1-eg-kvg",
-   "path": "viii-d-21-1-eg-kvg",
+   "path": "viii/viii-d-21-1-eg-kvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "viii-d-22-1-eg-uvg",
-   "path": "viii-d-22-1-eg-uvg",
+   "path": "viii/viii-d-22-1-eg-uvg",
    "id": "SBE SBE XI/3 182",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Unfallversicherung",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "viii-d-112-1",
-   "path": "viii-d-112-1",
+   "path": "viii/viii-d-112-1",
    "id": "SBE SBE XII/2 108",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "viii-e-21-3-sozialhilfegesetz-shg",
-   "path": "viii-e-21-3-sozialhilfegesetz-shg",
+   "path": "viii/viii-e-21-3-sozialhilfegesetz-shg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentliche Sozialhilfe",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "i-c-3-2",
-   "path": "i-c-3-2",
+   "path": "i/i-c-3-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "i-c-12-4-kantonale-burgerrechtsverordnung-kbuv",
-   "path": "i-c-12-4-kantonale-burgerrechtsverordnung-kbuv",
+   "path": "i/i-c-12-4-kantonale-burgerrechtsverordnung-kbuv",
    "id": "SBE SBE 2017 ...",
    "eli": null,
    "title": "Verordnung zum Kantonalen Bürgerrechtsgesetz",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "i-c-21-3",
-   "path": "i-c-21-3",
+   "path": "i/i-c-21-3",
    "id": "SBE SBE 2014 42",
    "eli": null,
    "title": "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "i-c-23-3-vo-eg-aug-asylg",
-   "path": "i-c-23-3-vo-eg-aug-asylg",
+   "path": "i/i-c-23-3-vo-eg-aug-asylg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "i-d-22-3-vpr",
-   "path": "i-d-22-3-vpr",
+   "path": "i/i-d-22-3-vpr",
    "id": "SBE SBE 2017 26",
    "eli": null,
    "title": "Verordnung über die politischen Rechte",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "i-d-24-2-pubv",
-   "path": "i-d-24-2-pubv",
+   "path": "i/i-d-24-2-pubv",
    "id": "SBE N 39 2885",
    "eli": null,
    "title": "Publikationsverordnung",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "i-e-1-2",
-   "path": "i-e-1-2",
+   "path": "i/i-e-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum kantonalen Gleichstellungsgesetz",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "i-f-2-vidag",
-   "path": "i-f-2-vidag",
+   "path": "i/i-f-2-vidag",
    "id": "SBE SBE VIII/8 467",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "ii-a-2-3-lrv",
-   "path": "ii-a-2-3-lrv",
+   "path": "ii/ii-a-2-3-lrv",
    "id": null,
    "eli": null,
    "title": "Landratsverordnung",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "ii-a-3-3-regierungs-und-verwaltungsorganisationsverordnung-rvov",
-   "path": "ii-a-3-3-regierungs-und-verwaltungsorganisationsverordnung-rvov",
+   "path": "ii/ii-a-3-3-regierungs-und-verwaltungsorganisationsverordnung-rvov",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation des Regierungsrates und der Verwaltung",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "ii-a-6-2-pv",
-   "path": "ii-a-6-2-pv",
+   "path": "ii/ii-a-6-2-pv",
    "id": null,
    "eli": null,
    "title": "Personalverordnung",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "ii-a-8-1-rathausplatzreglement-rpr",
-   "path": "ii-a-8-1-rathausplatzreglement-rpr",
+   "path": "ii/ii-a-8-1-rathausplatzreglement-rpr",
    "id": "SBE SBE 2026 41",
    "eli": null,
    "title": "Reglement über die Nutzung des Rathausplatzes",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "ii-c-1-1-lohnverordnung-lohnv",
-   "path": "ii-c-1-1-lohnverordnung-lohnv",
+   "path": "ii/ii-c-1-1-lohnverordnung-lohnv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "ii-c-4-3-lehrpersoneneinreihungsverordnung-lpev",
-   "path": "ii-c-4-3-lehrpersoneneinreihungsverordnung-lpev",
+   "path": "ii/ii-c-4-3-lehrpersoneneinreihungsverordnung-lpev",
    "id": "SBE SBE XI/7 480",
    "eli": null,
    "title": "Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "ii-d-1-1",
-   "path": "ii-d-1-1",
+   "path": "ii/ii-d-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Alterssicherung der Regierungsräte, der Gerichtspräsidenten und des Staatsanwaltes",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "ii-d-1-2",
-   "path": "ii-d-1-2",
+   "path": "ii/ii-d-1-2",
    "id": "SBE SBE VIII/8 481",
    "eli": null,
    "title": "Verordnung über die Alterssicherung der Behördenmitglieder",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "ii-d-2-2",
-   "path": "ii-d-2-2",
+   "path": "ii/ii-d-2-2",
    "id": "SBE SBE VIII/8 481",
    "eli": null,
    "title": "Verordnung über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "ii-e-2-1-korpv",
-   "path": "ii-e-2-1-korpv",
+   "path": "ii/ii-e-2-1-korpv",
    "id": "SBE SBE 2017 07",
    "eli": null,
    "title": "Korporationsverordnung",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "ii-g-2-3-v-eg-ivob",
-   "path": "ii-g-2-3-v-eg-ivob",
+   "path": "ii/ii-g-2-3-v-eg-ivob",
    "id": "SBE SBE 2024 05",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "ii-h-2-informatikverordnung-itv",
-   "path": "ii-h-2-informatikverordnung-itv",
+   "path": "ii/ii-h-2-informatikverordnung-itv",
    "id": "SBE SBE 2022 66",
    "eli": null,
    "title": "Verordnung über die Informatik",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "ii-h-3",
-   "path": "ii-h-3",
+   "path": "ii/ii-h-3",
    "id": "SBE SBE 2024 18",
    "eli": null,
    "title": "Verordnung zur Förderung der digitalen Transformation",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "ii-h-4-behordenportalverordnung-behopv",
-   "path": "ii-h-4-behordenportalverordnung-behopv",
+   "path": "ii/ii-h-4-behordenportalverordnung-behopv",
    "id": "SBE SBE 2024 21",
    "eli": null,
    "title": "Verordnung über das Behördenportal",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "ii-h-5-evrv",
-   "path": "ii-h-5-evrv",
+   "path": "ii/ii-h-5-evrv",
    "id": "SBE SBE 2024 22",
    "eli": null,
    "title": "Verordnung über das elektronische Verwaltungsverfahren",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "iii-a-3-gerichtsverwaltungsreglement",
-   "path": "iii-a-3-gerichtsverwaltungsreglement",
+   "path": "iii/iii-a-3-gerichtsverwaltungsreglement",
    "id": "SBE SBE IX/4 208",
    "eli": null,
    "title": "Reglement über die Gerichtsverwaltung des Kantons Glarus",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "iii-a-3-2-orog",
-   "path": "iii-a-3-2-orog",
+   "path": "iii/iii-a-3-2-orog",
    "id": "SBE SBE 2022 46",
    "eli": null,
    "title": "Reglement über die Organisation des Obergerichts des Kantons Glarus",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "iii-a-3-3-orvg",
-   "path": "iii-a-3-3-orvg",
+   "path": "iii/iii-a-3-3-orvg",
    "id": "SBE SBE 2022 18",
    "eli": null,
    "title": "Reglement über die Organisation des Verwaltungsgerichts des Kantons Glarus",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "iii-a-3-4-orkg",
-   "path": "iii-a-3-4-orkg",
+   "path": "iii/iii-a-3-4-orkg",
    "id": "SBE SBE 2022 38",
    "eli": null,
    "title": "Reglement über die Organisation des Kantonsgerichts des Kantons Glarus",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "iii-a-5-zivil-und-strafprozesskostenverordnung",
-   "path": "iii-a-5-zivil-und-strafprozesskostenverordnung",
+   "path": "iii/iii-a-5-zivil-und-strafprozesskostenverordnung",
    "id": "SBE SBE XI/8 534",
    "eli": null,
    "title": "Verordnung zu den Kosten im Zivil- und Strafprozess",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "iii-b-1-5-vo-eg-zgb-und-zum-vollziehungsgesetz-zum-bundesgesetz-uber-den-erwerb-von-grundstucken-durch-personen-im-ausland",
-   "path": "iii-b-1-5-vo-eg-zgb-und-zum-vollziehungsgesetz-zum-bundesgesetz-uber-den-erwerb-von-grundstucken-durch-personen-im-ausland",
+   "path": "iii/iii-b-1-5-vo-eg-zgb-und-zum-vollziehungsgesetz-zum-bundesgesetz-uber-den-erwerb-von-grundstucken-durch-personen-im-ausland",
    "id": "SBE SBE IX/7 339",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "iii-b-1-6-vo-kesb",
-   "path": "iii-b-1-6-vo-kesb",
+   "path": "iii/iii-b-1-6-vo-kesb",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Verordnung über die Kindes- und Erwachsenenschutzbehörde",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "iii-b-1-8-electronic-monitoring-verordnung-emv",
-   "path": "iii-b-1-8-electronic-monitoring-verordnung-emv",
+   "path": "iii/iii-b-1-8-electronic-monitoring-verordnung-emv",
    "id": "SBE SBE 2022 04",
    "eli": null,
    "title": "Verordnung über die elektronische Überwachung zum Schutz gewaltbetroffener Personen",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "iii-b-2-4",
-   "path": "iii-b-2-4",
+   "path": "iii/iii-b-2-4",
    "id": "SBE SBE XII/2 145",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "iii-b-3-2",
-   "path": "iii-b-3-2",
+   "path": "iii/iii-b-3-2",
    "id": "SBE SBE XI/1 51",
    "eli": null,
    "title": "Verordnung über Beurkundung und Beglaubigung mit Gebührentarif",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "iii-b-3-3",
-   "path": "iii-b-3-3",
+   "path": "iii/iii-b-3-3",
    "id": "SBE SBE X/7 448",
    "eli": null,
    "title": "Reglement über die Eignungsprüfung über Beurkundung und Beglaubigung",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "iii-b-4-1-stiftungsv",
-   "path": "iii-b-4-1-stiftungsv",
+   "path": "iii/iii-b-4-1-stiftungsv",
    "id": "SBE SBE XII/4 227",
    "eli": null,
    "title": "Stiftungsverordnung",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "iii-b-4-2-1-gebr-atioz",
-   "path": "iii-b-4-2-1-gebr-atioz",
+   "path": "iii/iii-b-4-2-1-gebr-atioz",
    "id": "SBE SBE XII/1 1",
    "eli": null,
    "title": "Gebührenreglement der BVG- und Stiftungsaufsicht Tessin, Ostschweiz und Zürich",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "iii-b-5-2-kantonale-zivilstandsverordnung",
-   "path": "iii-b-5-2-kantonale-zivilstandsverordnung",
+   "path": "iii/iii-b-5-2-kantonale-zivilstandsverordnung",
    "id": "SBE SBE IX/6 276",
    "eli": null,
    "title": "Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "iii-b-6-4",
-   "path": "iii-b-6-4",
+   "path": "iii/iii-b-6-4",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Führung des Grundbuchs mittels Informatik",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "iii-b-7-1-gebuhrentarif-zgb-gebt-zgb",
-   "path": "iii-b-7-1-gebuhrentarif-zgb-gebt-zgb",
+   "path": "iii/iii-b-7-1-gebuhrentarif-zgb-gebt-zgb",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren im Zivilrecht",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "iii-d-1-1",
-   "path": "iii-d-1-1",
+   "path": "iii/iii-d-1-1",
    "id": "SBE SBE IX/7 343",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "iii-f-1-1",
-   "path": "iii-f-1-1",
+   "path": "iii/iii-f-1-1",
    "id": "SBE SBE 2013 36",
    "eli": null,
    "title": "Kantonale Ordnungsbussenverordnung",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "iii-f-1-2-vobg",
-   "path": "iii-f-1-2-vobg",
+   "path": "iii/iii-f-1-2-vobg",
    "id": "SBE SBE 2020 04",
    "eli": null,
    "title": "Verordnung zur Ordnungsbussengesetzgebung des Bundes",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "iii-f-2",
-   "path": "iii-f-2",
+   "path": "iii/iii-f-2",
    "id": "SBE XI/8 512",
    "eli": null,
    "title": "Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "iii-f-3-gefangnisverordnung",
-   "path": "iii-f-3-gefangnisverordnung",
+   "path": "iii/iii-f-3-gefangnisverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Kantonsgefängnis vom 14. Mai 1996",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "iii-f-5-bewahrungshilfeverordnung",
-   "path": "iii-f-5-bewahrungshilfeverordnung",
+   "path": "iii/iii-f-5-bewahrungshilfeverordnung",
    "id": "SBE SBE X/4 195",
    "eli": null,
    "title": "Verordnung über die Bewährungshilfe",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "iii-f-6-kantonale-opferhilfeverordnung",
-   "path": "iii-f-6-kantonale-opferhilfeverordnung",
+   "path": "iii/iii-f-6-kantonale-opferhilfeverordnung",
    "id": "SBE SBE XII/3 213",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Hilfe an Opfer",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "iii-f-7-vsmo",
-   "path": "iii-f-7-vsmo",
+   "path": "iii/iii-f-7-vsmo",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "iii-g-2-kostenverordnung",
-   "path": "iii-g-2-kostenverordnung",
+   "path": "iii/iii-g-2-kostenverordnung",
    "id": "SBE SBE III/3 270",
    "eli": null,
    "title": "Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "iii-i-3",
-   "path": "iii-i-3",
+   "path": "iii/iii-i-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anwaltsprüfung",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "iv-a-21-2",
-   "path": "iv-a-21-2",
+   "path": "iv/iv-a-21-2",
    "id": "SBE SBE VI/2 160",
    "eli": null,
    "title": "Geschäftsreglement der Synode",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "iv-b-1-4-schulorganisationsverordnung-sov",
-   "path": "iv-b-1-4-schulorganisationsverordnung-sov",
+   "path": "iv/iv-b-1-4-schulorganisationsverordnung-sov",
    "id": "SBE SBE 2019 26",
    "eli": null,
    "title": "Verordnung über die Organisation der kantonalen Schulen",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "iv-b-1-5-bildungsangebotsverordnung-bav",
-   "path": "iv-b-1-5-bildungsangebotsverordnung-bav",
+   "path": "iv/iv-b-1-5-bildungsangebotsverordnung-bav",
    "id": "SBE SBE 2019 27",
    "eli": null,
    "title": "Verordnung über das kantonale Bildungsangebot",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "iv-b-1-6-privatbeschulungsverordnung-pschuv",
-   "path": "iv-b-1-6-privatbeschulungsverordnung-pschuv",
+   "path": "iv/iv-b-1-6-privatbeschulungsverordnung-pschuv",
    "id": "SBE SBE 2022 49",
    "eli": null,
    "title": "Verordnung über den privaten Einzelunterricht und die Privatschulen",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "iv-b-1-14-pauschalbeitragsverordnung-paubv",
-   "path": "iv-b-1-14-pauschalbeitragsverordnung-paubv",
+   "path": "iv/iv-b-1-14-pauschalbeitragsverordnung-paubv",
    "id": "SBE SBE 2022 62",
    "eli": null,
    "title": "Verordnung über die Festsetzung der Pauschalbeiträge für die Kinderbetreuung",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "iv-b-1-15-kinderbetreuungsverordnung-kibv",
-   "path": "iv-b-1-15-kinderbetreuungsverordnung-kibv",
+   "path": "iv/iv-b-1-15-kinderbetreuungsverordnung-kibv",
    "id": "SBE SBE 2022 63",
    "eli": null,
    "title": "Verordnung über den Vollzug des Kinderbetreuungsgesetzes",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "iv-b-4-1-organisationsreglement-kantonsschule-kor",
-   "path": "iv-b-4-1-organisationsreglement-kantonsschule-kor",
+   "path": "iv/iv-b-4-1-organisationsreglement-kantonsschule-kor",
    "id": "SBE SBE 2020 18",
    "eli": null,
    "title": "Reglement über die Organisation der Kantonsschule",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "iv-b-4-2-reglement-gymnasium-rgym",
-   "path": "iv-b-4-2-reglement-gymnasium-rgym",
+   "path": "iv/iv-b-4-2-reglement-gymnasium-rgym",
    "id": null,
    "eli": null,
    "title": "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "iv-b-4-3-reglement-fachmittelschule-rfms",
-   "path": "iv-b-4-3-reglement-fachmittelschule-rfms",
+   "path": "iv/iv-b-4-3-reglement-fachmittelschule-rfms",
    "id": "SBE SBE 2020 27",
    "eli": null,
    "title": "Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "iv-b-4-6-sportschulreglement-rspsch",
-   "path": "iv-b-4-6-sportschulreglement-rspsch",
+   "path": "iv/iv-b-4-6-sportschulreglement-rspsch",
    "id": "SBE SBE 2020 28",
    "eli": null,
    "title": "Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "iv-b-6-2-musikschulverordnung-msv",
-   "path": "iv-b-6-2-musikschulverordnung-msv",
+   "path": "iv/iv-b-6-2-musikschulverordnung-msv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die musikalische Bildung",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "iv-b-11-1-schulgesundheits-und-zahnpflegeverordnung-sgzv",
-   "path": "iv-b-11-1-schulgesundheits-und-zahnpflegeverordnung-sgzv",
+   "path": "iv/iv-b-11-1-schulgesundheits-und-zahnpflegeverordnung-sgzv",
    "id": "SBE SBE XII/4 312",
    "eli": null,
    "title": "Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "iv-b-31-1-volksschulverordnung-vsv",
-   "path": "iv-b-31-1-volksschulverordnung-vsv",
+   "path": "iv/iv-b-31-1-volksschulverordnung-vsv",
    "id": "SBE SBE XI/4 290",
    "eli": null,
    "title": "Verordnung über die Volksschule",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "iv-b-31-2-volksschulvollzugsverordnung-vsvv",
-   "path": "iv-b-31-2-volksschulvollzugsverordnung-vsvv",
+   "path": "iv/iv-b-31-2-volksschulvollzugsverordnung-vsvv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Gesetzgebung zur Volksschule",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "iv-b-31-3-promotionsverordnung-promv",
-   "path": "iv-b-31-3-promotionsverordnung-promv",
+   "path": "iv/iv-b-31-3-promotionsverordnung-promv",
    "id": "SBE SBE 2020 25",
    "eli": null,
    "title": "Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "iv-b-51-2-1-berufsbildungsverordnung-bbv",
-   "path": "iv-b-51-2-1-berufsbildungsverordnung-bbv",
+   "path": "iv/iv-b-51-2-1-berufsbildungsverordnung-bbv",
    "id": "SBE SBE 2017 19",
    "eli": null,
    "title": "Verordnung über die Steuerung und die Aufgaben in der Berufsbildung",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "iv-b-51-6",
-   "path": "iv-b-51-6",
+   "path": "iv/iv-b-51-6",
    "id": "SBE SBE XI/2 110",
    "eli": null,
    "title": "Reglement über die Qualifikationsverfahren in der beruflichen Grundbildung",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "iv-b-51-8",
-   "path": "iv-b-51-8",
+   "path": "iv/iv-b-51-8",
    "id": null,
    "eli": null,
    "title": "Reglement über die Berufsmaturität",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "iv-c-1-3",
-   "path": "iv-c-1-3",
+   "path": "iv/iv-c-1-3",
    "id": "SBE SBE XII/1 13",
    "eli": null,
    "title": "Reglement über die Weiterbildung der Lehrpersonen",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "iv-c-2-4",
-   "path": "iv-c-2-4",
+   "path": "iv/iv-c-2-4",
    "id": "SBE SBE XII/4 316",
    "eli": null,
    "title": "Verordnung zur Beurteilung und Förderung der Lehrpersonen",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "iv-c-2-6-intensivweiterbildungsverordnung-iwv",
-   "path": "iv-c-2-6-intensivweiterbildungsverordnung-iwv",
+   "path": "iv/iv-c-2-6-intensivweiterbildungsverordnung-iwv",
    "id": "SBE SBE 2026 28",
    "eli": null,
    "title": "Verordnung über die Intensivweiterbildung der Lehrpersonen kantonaler Schulen",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "iv-d-1-2",
-   "path": "iv-d-1-2",
+   "path": "iv/iv-d-1-2",
    "id": null,
    "eli": null,
    "title": "Sportverordnung",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "iv-d-1-3",
-   "path": "iv-d-1-3",
+   "path": "iv/iv-d-1-3",
    "id": null,
    "eli": null,
    "title": "Sportfondsverordnung",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "iv-e-1-3-stipendienverordnung",
-   "path": "iv-e-1-3-stipendienverordnung",
+   "path": "iv/iv-e-1-3-stipendienverordnung",
    "id": "SBE SBE XII/4 301",
    "eli": null,
    "title": "Verordnung über die Ausbildungs- und Schulgeldbeiträge",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "iv-e-5",
-   "path": "iv-e-5",
+   "path": "iv/iv-e-5",
    "id": "SBE SBE V/2 79",
    "eli": null,
    "title": "Verordnung über den Marty’schen Stipendienfonds",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "iv-e-6",
-   "path": "iv-e-6",
+   "path": "iv/iv-e-6",
    "id": "SBE N 39 2908",
    "eli": null,
    "title": "Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "iv-f-1-1",
-   "path": "iv-f-1-1",
+   "path": "iv/iv-f-1-1",
    "id": "SBE SBE IX/7 350",
    "eli": null,
    "title": "Kulturfondsverordnung",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "iv-f-2",
-   "path": "iv-f-2",
+   "path": "iv/iv-f-2",
    "id": "SBE SBE IX/7 418",
    "eli": null,
    "title": "Verordnung über die Landesbibliothek",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "iv-g-1-3",
-   "path": "iv-g-1-3",
+   "path": "iv/iv-g-1-3",
    "id": "SBE SBE IX/7 351",
    "eli": null,
    "title": "Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "iv-g-1-4",
-   "path": "iv-g-1-4",
+   "path": "iv/iv-g-1-4",
    "id": "SBE SBE XI/3 240",
    "eli": null,
    "title": "Verordnung über den Fonds für Natur- und Landschaftsschutz",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "iv-g-1-7",
-   "path": "iv-g-1-7",
+   "path": "iv/iv-g-1-7",
    "id": "SBE SBE 2014 72",
    "eli": null,
    "title": "Verordnung über die Naturschutzbewirtschaftungsbeiträge",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "iv-g-2-1",
-   "path": "iv-g-2-1",
+   "path": "iv/iv-g-2-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "iv-g-3-1",
-   "path": "iv-g-3-1",
+   "path": "iv/iv-g-3-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Arten- und Biotopschutz",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "iv-g-3-3",
-   "path": "iv-g-3-3",
+   "path": "iv/iv-g-3-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Schutz der Pilze",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "iv-g-4-1",
-   "path": "iv-g-4-1",
+   "path": "iv/iv-g-4-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über Ausgrabungen und Funde",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "ix-a-4-1-vkef",
-   "path": "ix-a-4-1-vkef",
+   "path": "ix/ix-a-4-1-vkef",
    "id": "SBE SBE 2026 17",
    "eli": null,
    "title": "Verordnung zu den Kriterien für die Entwicklung von Flächen und Immobilien",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "ix-b-21-3-ruhetagsverordnung",
-   "path": "ix-b-21-3-ruhetagsverordnung",
+   "path": "ix/ix-b-21-3-ruhetagsverordnung",
    "id": "SBE SBE IX/7 401",
    "eli": null,
    "title": "Verordnung über den Vollzug des Ruhetagsgesetzes",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "ix-b-22-2-gastgewerbeverordnung-ggv",
-   "path": "ix-b-22-2-gastgewerbeverordnung-ggv",
+   "path": "ix/ix-b-22-2-gastgewerbeverordnung-ggv",
    "id": "SBE SBE 2023 04",
    "eli": null,
    "title": "Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "ix-b-24-2-vkgg",
-   "path": "ix-b-24-2-vkgg",
+   "path": "ix/ix-b-24-2-vkgg",
    "id": "SBE SBE X/3 129",
    "eli": null,
    "title": "Verordnung zum Kantonalen Geldspielgesetz",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "ix-b-25-2-hgv",
-   "path": "ix-b-25-2-hgv",
+   "path": "ix/ix-b-25-2-hgv",
    "id": "SBE SBE 2014 07",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Handels- und Gewerbetätigkeiten",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "ix-b-25-5-vollzugsverordnung-zum-waffengesetz",
-   "path": "ix-b-25-5-vollzugsverordnung-zum-waffengesetz",
+   "path": "ix/ix-b-25-5-vollzugsverordnung-zum-waffengesetz",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "ix-b-25-8",
-   "path": "ix-b-25-8",
+   "path": "ix/ix-b-25-8",
    "id": "SBE SBE IX/7 403",
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "ix-b-26-1",
-   "path": "ix-b-26-1",
+   "path": "ix/ix-b-26-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "ix-b-31-2",
-   "path": "ix-b-31-2",
+   "path": "ix/ix-b-31-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "ix-c-1-2-tourismusentwicklungsverordnung-tev",
-   "path": "ix-c-1-2-tourismusentwicklungsverordnung-tev",
+   "path": "ix/ix-c-1-2-tourismusentwicklungsverordnung-tev",
    "id": "SBE SBE X/6 385",
    "eli": null,
    "title": "Verordnung zum Tourismusentwicklungsgesetz",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "ix-d-1-2-lwvo",
-   "path": "ix-d-1-2-lwvo",
+   "path": "ix/ix-d-1-2-lwvo",
    "id": null,
    "eli": null,
    "title": "Kantonale Landwirtschaftsverordnung",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "ix-d-1-4-gebuhrenverordnung-landwirtschaft",
-   "path": "ix-d-1-4-gebuhrenverordnung-landwirtschaft",
+   "path": "ix/ix-d-1-4-gebuhrenverordnung-landwirtschaft",
    "id": "SBE SBE 2015 04",
    "eli": null,
    "title": "Verordnung über die Erhebung von Gebühren für landwirtschaftliche Beratungen des Kantons Glarus",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "ix-d-3-1-pachtzins-verordnung",
-   "path": "ix-d-3-1-pachtzins-verordnung",
+   "path": "ix/ix-d-3-1-pachtzins-verordnung",
    "id": "SBE SBE VIII/3 130",
    "eli": null,
    "title": "Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "ix-d-4-1-strukturverbesserungsverordnung-kant-svv",
-   "path": "ix-d-4-1-strukturverbesserungsverordnung-kant-svv",
+   "path": "ix/ix-d-4-1-strukturverbesserungsverordnung-kant-svv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "ix-d-621-1-kantonale-weinbauverordnung",
-   "path": "ix-d-621-1-kantonale-weinbauverordnung",
+   "path": "ix/ix-d-621-1-kantonale-weinbauverordnung",
    "id": "SBE SBE XII/3 221",
    "eli": null,
    "title": "Verordnung über den Weinbau",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "ix-d-621-2",
-   "path": "ix-d-621-2",
+   "path": "ix/ix-d-621-2",
    "id": "SBE SBE 2020 33",
    "eli": null,
    "title": "Verordnung über die kontrollierten Ursprungsbezeichnungen für Weine",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "ix-d-631-6",
-   "path": "ix-d-631-6",
+   "path": "ix/ix-d-631-6",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bienenzucht und die Bienenhaltung",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "ix-d-633-2-veterinarverordnung-vetv",
-   "path": "ix-d-633-2-veterinarverordnung-vetv",
+   "path": "ix/ix-d-633-2-veterinarverordnung-vetv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "ix-d-633-5-viehsteuerverordnung-viehstv",
-   "path": "ix-d-633-5-viehsteuerverordnung-viehstv",
+   "path": "ix/ix-d-633-5-viehsteuerverordnung-viehstv",
    "id": "SBE SBE 2014 10",
    "eli": null,
    "title": "Verordnung über die Viehsteuer",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "ix-e-1-2",
-   "path": "ix-e-1-2",
+   "path": "ix/ix-e-1-2",
    "id": "SBE SBE IX/7 414",
    "eli": null,
    "title": "Verordnung zum kantonalen Waldgesetz",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "ix-e-1-3-naturgefahrenverordnung-ngv",
-   "path": "ix-e-1-3-naturgefahrenverordnung-ngv",
+   "path": "ix/ix-e-1-3-naturgefahrenverordnung-ngv",
    "id": "SBE SBE 2016 09",
    "eli": null,
    "title": "Verordnung zum Schutz vor Naturgefahren",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "ix-e-2-4",
-   "path": "ix-e-2-4",
+   "path": "ix/ix-e-2-4",
    "id": null,
    "eli": null,
    "title": "Verordnung für die forstliche Planung",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "v-a-11-2",
-   "path": "v-a-11-2",
+   "path": "v/v-a-11-2",
    "id": null,
    "eli": null,
    "title": "Polizeiverordnung",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "v-a-11-4",
-   "path": "v-a-11-4",
+   "path": "v/v-a-11-4",
    "id": "SBE SBE XI/1 64",
    "eli": null,
    "title": "Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "v-c-1-2-brandschutzverordnung",
-   "path": "v-c-1-2-brandschutzverordnung",
+   "path": "v/v-c-1-2-brandschutzverordnung",
    "id": "SBE SBE IX/1",
    "eli": null,
    "title": "Verordnung zum Gesetz über den Brandschutz und die Feuerwehr",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "v-c-1-4",
-   "path": "v-c-1-4",
+   "path": "v/v-c-1-4",
    "id": "SBE SBE IX/1 32",
    "eli": null,
    "title": "Kantonales Feuerwehrreglement",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "v-c-1-7",
-   "path": "v-c-1-7",
+   "path": "v/v-c-1-7",
    "id": "SBE SBE 2013 44",
    "eli": null,
    "title": "Präventionsreglement",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "v-c-1-8",
-   "path": "v-c-1-8",
+   "path": "v/v-c-1-8",
    "id": "SBE SBE 2023 38",
    "eli": null,
    "title": "Gebührenreglement über den Brandschutz und das Kaminfegerwesen",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "v-c-4-3",
-   "path": "v-c-4-3",
+   "path": "v/v-c-4-3",
    "id": "SBE SBE 2013 45",
    "eli": null,
    "title": "Kaminfegerreglement",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "v-d-1-2",
-   "path": "v-d-1-2",
+   "path": "v/v-d-1-2",
    "id": "SBE SBE XII",
    "eli": null,
    "title": "Vollzugsreglement zum Sachversicherungsgesetz",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "v-d-2-1",
-   "path": "v-d-2-1",
+   "path": "v/v-d-2-1",
    "id": "SBE SBE XII/1 24",
    "eli": null,
    "title": "Entschädigungsreglement für den Verwaltungsrat der Glarnersach",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "v-d-2-2-aufsichtsverordnung-glarnersach-vagl",
-   "path": "v-d-2-2-aufsichtsverordnung-glarnersach-vagl",
+   "path": "v/v-d-2-2-aufsichtsverordnung-glarnersach-vagl",
    "id": "SBE SBE XII/1 17",
    "eli": null,
    "title": "Verordnung über die Aufsicht des Regierungsrates bei der Kantonalen Sachversicherung",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "v-d-2-3",
-   "path": "v-d-2-3",
+   "path": "v/v-d-2-3",
    "id": "SBE SBE 2016 29",
    "eli": null,
    "title": "Personalreglement Glarnersach",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "v-e-2-militarverordnung-mv",
-   "path": "v-e-2-militarverordnung-mv",
+   "path": "v/v-e-2-militarverordnung-mv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Militärwesen",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "v-e-3",
-   "path": "v-e-3",
+   "path": "v/v-e-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Militärunterstützungsfonds",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "v-f-2-zivilschutzverordnung-zsvo",
-   "path": "v-f-2-zivilschutzverordnung-zsvo",
+   "path": "v/v-f-2-zivilschutzverordnung-zsvo",
    "id": "SBE SBE 2014 09",
    "eli": null,
    "title": "Verordnung zum Gesetz über den Zivilschutz",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "v-g-2-bevolkerungsschutzverordnung-bevv",
-   "path": "v-g-2-bevolkerungsschutzverordnung-bevv",
+   "path": "v/v-g-2-bevolkerungsschutzverordnung-bevv",
    "id": "SBE SBE 2013 32",
    "eli": null,
    "title": "Verordnung zum Gesetz über den Bevölkerungsschutz",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "v-h-4-kantonale-landesversorgungsverordnung-lvv",
-   "path": "v-h-4-kantonale-landesversorgungsverordnung-lvv",
+   "path": "v/v-h-4-kantonale-landesversorgungsverordnung-lvv",
    "id": "SBE SBE 2013 33",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "vi-a-1-2-1-finanzhaushaltverordnung-fhv",
-   "path": "vi-a-1-2-1-finanzhaushaltverordnung-fhv",
+   "path": "vi/vi-a-1-2-1-finanzhaushaltverordnung-fhv",
    "id": "SBE SBE XI/5 318",
    "eli": null,
    "title": "Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "vi-c-1-1-1-kantonale-verordnung-uber-die-kalte-progression-kvkp",
-   "path": "vi-c-1-1-1-kantonale-verordnung-uber-die-kalte-progression-kvkp",
+   "path": "vi/vi-c-1-1-1-kantonale-verordnung-uber-die-kalte-progression-kvkp",
    "id": "SBE SBE 2023 32",
    "eli": null,
    "title": "Verordnung über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei den Kantons- und Gemeindesteuern",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "vi-c-1-2-steuerverordnung-stv",
-   "path": "vi-c-1-2-steuerverordnung-stv",
+   "path": "vi/vi-c-1-2-steuerverordnung-stv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Steuergesetz",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "vi-c-1-3-berufskostenverordnung-bkv",
-   "path": "vi-c-1-3-berufskostenverordnung-bkv",
+   "path": "vi/vi-c-1-3-berufskostenverordnung-bkv",
    "id": "SBE, Beschluss vom 2000-11-21",
    "eli": null,
    "title": "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "vi-c-1-4",
-   "path": "vi-c-1-4",
+   "path": "vi/vi-c-1-4",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bewertung der Grundstücke",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "vi-c-1-5",
-   "path": "vi-c-1-5",
+   "path": "vi/vi-c-1-5",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Quellensteuer natürlicher und juristischer Personen",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "vi-c-1-6-liegenschaftskostenverordnung-klkv",
-   "path": "vi-c-1-6-liegenschaftskostenverordnung-klkv",
+   "path": "vi/vi-c-1-6-liegenschaftskostenverordnung-klkv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "vi-c-1-7-steuerbezugsverordnung-stbv",
-   "path": "vi-c-1-7-steuerbezugsverordnung-stbv",
+   "path": "vi/vi-c-1-7-steuerbezugsverordnung-stbv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Steuerbezug",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "vi-c-1-7-1",
-   "path": "vi-c-1-7-1",
+   "path": "vi/vi-c-1-7-1",
    "id": "SBE SBE 2014 67",
    "eli": null,
    "title": "Verordnung über Zinsen, Skonti und Bezugslimiten für die Kantons- und Gemeindesteuern",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "vi-c-1-8-etax-verordnung-etaxv",
-   "path": "vi-c-1-8-etax-verordnung-etaxv",
+   "path": "vi/vi-c-1-8-etax-verordnung-etaxv",
    "id": "SBE SBE 2021 39",
    "eli": null,
    "title": "Verordnung über die elektronische Einreichung der Steuererklärung",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "vi-c-1-10",
-   "path": "vi-c-1-10",
+   "path": "vi/vi-c-1-10",
    "id": "SBE SBE I/1 8",
    "eli": null,
    "title": "Verordnung über die Durchführung der pauschalen Steueranrechnung",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "vi-c-2-1",
-   "path": "vi-c-2-1",
+   "path": "vi/vi-c-2-1",
    "id": "SBE SBE VII/8 360",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die direkte Bundessteuer",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "vi-c-2-2",
-   "path": "vi-c-2-2",
+   "path": "vi/vi-c-2-2",
    "id": "SBE SBE VII/8 368",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Verrechnungssteuer",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "vi-c-2-3",
-   "path": "vi-c-2-3",
+   "path": "vi/vi-c-2-3",
    "id": "SBE SBE V/7 344",
    "eli": null,
    "title": "Verordnung über den Vollzug der Rückerstattung des zusätzlichen Steuerrückbehaltes USA",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "vi-c-4-7",
-   "path": "vi-c-4-7",
+   "path": "vi/vi-c-4-7",
    "id": "SBE SBE XII/3 188",
    "eli": null,
    "title": "Verordnung über die Gebühren der Arbeitsmarktbehörde",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "vi-e-22-7-wildruhezonenverordnung-wrzv",
-   "path": "vi-e-22-7-wildruhezonenverordnung-wrzv",
+   "path": "vi/vi-e-22-7-wildruhezonenverordnung-wrzv",
    "id": "SBE SBE 2016 31/SBE 2017 09",
    "eli": null,
    "title": "Verordnung über die Wildruhezonen",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "vi-e-22-8",
-   "path": "vi-e-22-8",
+   "path": "vi/vi-e-22-8",
    "id": "SBE SBE 2018 12",
    "eli": null,
    "title": "Verordnung über das Jagdverbot bei den Fabrikweihern in Niederurnen",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "vi-e-31-2",
-   "path": "vi-e-31-2",
+   "path": "vi/vi-e-31-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Fischerei",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "vi-e-31-3",
-   "path": "vi-e-31-3",
+   "path": "vi/vi-e-31-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Fischereigesetzgebung",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "vi-e-31-4",
-   "path": "vi-e-31-4",
+   "path": "vi/vi-e-31-4",
    "id": "SBE SBE XI/8 510",
    "eli": null,
    "title": "Verordnung über die Patenttaxen für die Fischerei im Walensee",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "vi-e-211-2-jagdverordnung",
-   "path": "vi-e-211-2-jagdverordnung",
+   "path": "vi/vi-e-211-2-jagdverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum kantonalen Jagdgesetz",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "vi-e-211-3-wildschadenverordnung",
-   "path": "vi-e-211-3-wildschadenverordnung",
+   "path": "vi/vi-e-211-3-wildschadenverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Verhütung und Vergütung von Wildschäden",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "vi-e-211-4",
-   "path": "vi-e-211-4",
+   "path": "vi/vi-e-211-4",
    "id": "SBE SBE IX/7 366",
    "eli": null,
    "title": "Verordnung über den Vollzug der Jagdgesetzgebung",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "vi-e-211-6",
-   "path": "vi-e-211-6",
+   "path": "vi/vi-e-211-6",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "vi-e-211-7-gebuhrenverordnung-jagd-und-fischerei-gebvjf",
-   "path": "vi-e-211-7-gebuhrenverordnung-jagd-und-fischerei-gebvjf",
+   "path": "vi/vi-e-211-7-gebuhrenverordnung-jagd-und-fischerei-gebvjf",
    "id": "SBE SBE 2015 59",
    "eli": null,
    "title": "Verordnung über die Gebühren für Dienstleistungen der Jagd- und Fischereibehörden",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "vi-e-211-8-jfaor",
-   "path": "vi-e-211-8-jfaor",
+   "path": "vi/vi-e-211-8-jfaor",
    "id": "SBE SBE 2024 10",
    "eli": null,
    "title": "Reglement für die kantonalen Jagd- und Fischereiaufsichtsorgane",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "vi-e-211-9-vejw",
-   "path": "vi-e-211-9-vejw",
+   "path": "vi/vi-e-211-9-vejw",
    "id": "SBE SBE 2025 18",
    "eli": null,
    "title": "Verordnung über den Einbezug von Jagdberechtigten im Umgang mit Wölfen",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "vi-e-212-2-jagdausbildungsverordnung-jav",
-   "path": "vi-e-212-2-jagdausbildungsverordnung-jav",
+   "path": "vi/vi-e-212-2-jagdausbildungsverordnung-jav",
    "id": "SBE SBE 2013 12",
    "eli": null,
    "title": "Verordnung über die Jagdausbildung",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "vi-e-212-3-jagdhundeverordnung",
-   "path": "vi-e-212-3-jagdhundeverordnung",
+   "path": "vi/vi-e-212-3-jagdhundeverordnung",
    "id": "SBE SBE 2013 13",
    "eli": null,
    "title": "Verordnung über die Jagdhunde",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "vi-e-212-4-treffsicherheitsnachweisverordnung-tsnwv",
-   "path": "vi-e-212-4-treffsicherheitsnachweisverordnung-tsnwv",
+   "path": "vi/vi-e-212-4-treffsicherheitsnachweisverordnung-tsnwv",
    "id": "SBE SBE 2015 44",
    "eli": null,
    "title": "Verordnung über den Nachweis der Treffsicherheit",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "vii-a-2-3-kantonale-geoinformationsverordnung-kgeoiv",
-   "path": "vii-a-2-3-kantonale-geoinformationsverordnung-kgeoiv",
+   "path": "vii/vii-a-2-3-kantonale-geoinformationsverordnung-kgeoiv",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "vii-a-2-4-geodatengebuhrenverordnung-geogv",
-   "path": "vii-a-2-4-geodatengebuhrenverordnung-geogv",
+   "path": "vii/vii-a-2-4-geodatengebuhrenverordnung-geogv",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Verordnung über die Gebühren für Zugang, Abgabe und Nutzung von Geodaten und Geodiensten",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "vii-a-2-5",
-   "path": "vii-a-2-5",
+   "path": "vii/vii-a-2-5",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Kantonale Verordnung über die amtliche Vermessung",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "vii-b-1-2",
-   "path": "vii-b-1-2",
+   "path": "vii/vii-b-1-2",
    "id": "SBE SBE XII/1 31",
    "eli": null,
    "title": "Bauverordnung",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "vii-b-1-4-raumentwicklungs-und-baugesetzgebungsvollzugsverordnung-rbgvv",
-   "path": "vii-b-1-4-raumentwicklungs-und-baugesetzgebungsvollzugsverordnung-rbgvv",
+   "path": "vii/vii-b-1-4-raumentwicklungs-und-baugesetzgebungsvollzugsverordnung-rbgvv",
    "id": "SBE SBE XII/2 140",
    "eli": null,
    "title": "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "vii-b-1-5",
-   "path": "vii-b-1-5",
+   "path": "vii/vii-b-1-5",
    "id": "SBE SBE XII/2 144",
    "eli": null,
    "title": "Verordnung über die Gebühren für die Bearbeitung der Baugesuche durch die kantonalen Instanzen",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "vii-b-6-1-1",
-   "path": "vii-b-6-1-1",
+   "path": "vii/vii-b-6-1-1",
    "id": "SBE SBE IX/7 372",
    "eli": null,
    "title": "Verordnung zum Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "vii-c-11-1-1",
-   "path": "vii-c-11-1-1",
+   "path": "vii/vii-c-11-1-1",
    "id": "SBE SBE IX/7 373",
    "eli": null,
    "title": "Verordnung zum Strassengesetz",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "vii-c-11-3-reklameverordnung",
-   "path": "vii-c-11-3-reklameverordnung",
+   "path": "vii/vii-c-11-3-reklameverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "vii-c-11-3-1",
-   "path": "vii-c-11-3-1",
+   "path": "vii/vii-c-11-3-1",
    "id": "SBE SBE IX/7 374",
    "eli": null,
    "title": "Verordnung über den Vollzug der Reklameverordnung",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "vii-c-11-6-vlk",
-   "path": "vii-c-11-6-vlk",
+   "path": "vii/vii-c-11-6-vlk",
    "id": "SBE SBE 2025 15",
    "eli": null,
    "title": "Verordnung über den Lawinendienst für die Kantonsstrassen",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "vii-c-11-8-1-vv-kvwg",
-   "path": "vii-c-11-8-1-vv-kvwg",
+   "path": "vii/vii-c-11-8-1-vv-kvwg",
    "id": "SBE SBE 2024 24",
    "eli": null,
    "title": "Verordnung über den Vollzug des kantonalen Veloweggesetzes",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "vii-c-11-9",
-   "path": "vii-c-11-9",
+   "path": "vii/vii-c-11-9",
    "id": "SBE SBE IX/6 305",
    "eli": null,
    "title": "Verordnung über die Fuss- und Wanderwege",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "vii-c-11-9-1",
-   "path": "vii-c-11-9-1",
+   "path": "vii/vii-c-11-9-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "vii-c-12-1",
-   "path": "vii-c-12-1",
+   "path": "vii/vii-c-12-1",
    "id": null,
    "eli": null,
    "title": "Kantonale Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen vom 8. März 1960",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "vii-d-4-2",
-   "path": "vii-d-4-2",
+   "path": "vii/vii-d-4-2",
    "id": "SBE SBE IX/7 378",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt und zum Gesetz über die Besteuerung der Wasserfahrzeuge",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "vii-d-4-3-smerv",
-   "path": "vii-d-4-3-smerv",
+   "path": "vii/vii-d-4-3-smerv",
    "id": "SBE SBE 2025 10",
    "eli": null,
    "title": "Verordnung über die Melde-, Einwasserungsbewilligungs- und Reinigungspflicht für Schiffe",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "vii-d-5-1",
-   "path": "vii-d-5-1",
+   "path": "vii/vii-d-5-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "vii-d-6-1-1-vv-ovg",
-   "path": "vii-d-6-1-1-vv-ovg",
+   "path": "vii/vii-d-6-1-1-vv-ovg",
    "id": "SBE SBE 2025 22",
    "eli": null,
    "title": "Verordnung über den Vollzug des Gesetzes über den öffentlichen Verkehr",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "vii-d-6-3",
-   "path": "vii-d-6-3",
+   "path": "vii/vii-d-6-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderung",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "vii-d-11-2",
-   "path": "vii-d-11-2",
+   "path": "vii/vii-d-11-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Strassenverkehr",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "vii-d-11-4",
-   "path": "vii-d-11-4",
+   "path": "vii/vii-d-11-4",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "vii-d-11-7-vollzugsverordnung-fahrverbot-klontal",
-   "path": "vii-d-11-7-vollzugsverordnung-fahrverbot-klontal",
+   "path": "vii/vii-d-11-7-vollzugsverordnung-fahrverbot-klontal",
    "id": "SBE SBE 2025 42",
    "eli": null,
    "title": "Verordnung über den Vollzug zum Fahrverbot im Klöntal",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "vii-d-12-3-strassen-und-schifffahrtsgebuhrenverordnung-strgebv",
-   "path": "vii-d-12-3-strassen-und-schifffahrtsgebuhrenverordnung-strgebv",
+   "path": "vii/vii-d-12-3-strassen-und-schifffahrtsgebuhrenverordnung-strgebv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "vii-d-12-4-verkehrssteuernrabattverordnung-vstrv",
-   "path": "vii-d-12-4-verkehrssteuernrabattverordnung-vstrv",
+   "path": "vii/vii-d-12-4-verkehrssteuernrabattverordnung-vstrv",
    "id": "SBE SBE XII/3 205",
    "eli": null,
    "title": "Verordnung über das ökologische Rabattsystem der Verkehrssteuern",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "vii-d-12-5",
-   "path": "vii-d-12-5",
+   "path": "vii/vii-d-12-5",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren für die Bewilligung von Veranstaltungen auf öffentlichen Strassen und von Strassensignalisationen",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "vii-d-41-4",
-   "path": "vii-d-41-4",
+   "path": "vii/vii-d-41-4",
    "id": "SBE SBE IX/2 56",
    "eli": null,
    "title": "Verordnung über die Schifffahrt auf dem Linthkanal",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "vii-d-43-2",
-   "path": "vii-d-43-2",
+   "path": "vii/vii-d-43-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Besteuerung der Wasserfahrzeuge",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "vii-e-1-2",
-   "path": "vii-e-1-2",
+   "path": "vii/vii-e-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Energiegesetz",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "vii-e-1-2-1",
-   "path": "vii-e-1-2-1",
+   "path": "vii/vii-e-1-2-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Energiegesetzgebung",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "vii-e-1-3",
-   "path": "vii-e-1-3",
+   "path": "vii/vii-e-1-3",
    "id": "SBE SBE XI/7 470",
    "eli": null,
    "title": "Verordnung über den Energiefonds",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "vii-e-1-3-1-energiefondsvollzugsverordnung-vv-enf",
-   "path": "vii-e-1-3-1-energiefondsvollzugsverordnung-vv-enf",
+   "path": "vii/vii-e-1-3-1-energiefondsvollzugsverordnung-vv-enf",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Verordnung über den Energiefonds",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "vii-e-3",
-   "path": "vii-e-3",
+   "path": "vii/vii-e-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über Rohrleitungsanlagen",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "viii-a-1-7-ausbildungspflichtverordnung-apv",
-   "path": "viii-a-1-7-ausbildungspflichtverordnung-apv",
+   "path": "viii/viii-a-1-7-ausbildungspflichtverordnung-apv",
    "id": "SBE SBE 2024 11",
    "eli": null,
    "title": "Verordnung über die Ausbildungspflicht im Bereich der Pflege",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "viii-a-1-8-forderverordnung-pflege-fopv",
-   "path": "viii-a-1-8-forderverordnung-pflege-fopv",
+   "path": "viii/viii-a-1-8-forderverordnung-pflege-fopv",
    "id": "SBE SBE 2024 12",
    "eli": null,
    "title": "Kantonale Verordnung für die Förderung der Ausbildung im Bereich der Pflege",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "viii-a-3-1-gesundheitsberufeverordnung-gesbv",
-   "path": "viii-a-3-1-gesundheitsberufeverordnung-gesbv",
+   "path": "viii/viii-a-3-1-gesundheitsberufeverordnung-gesbv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "viii-a-4-1-heil-und-betaubungsmittelvollzugsverordnung-hbvv",
-   "path": "viii-a-4-1-heil-und-betaubungsmittelvollzugsverordnung-hbvv",
+   "path": "viii/viii-a-4-1-heil-und-betaubungsmittelvollzugsverordnung-hbvv",
    "id": "SBE SBE XI/2 116",
    "eli": null,
    "title": "Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "viii-a-51-2-lebensmittel-und-chemikalienvollzugsverordnung-lcvv",
-   "path": "viii-a-51-2-lebensmittel-und-chemikalienvollzugsverordnung-lcvv",
+   "path": "viii/viii-a-51-2-lebensmittel-und-chemikalienvollzugsverordnung-lcvv",
    "id": "SBE SBE 2017 35",
    "eli": null,
    "title": "Verordnung über den Vollzug des eidgenössischen Lebensmittelgesetzes und des eidgenössischen Chemikaliengesetzes",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "viii-a-61-2-epidemiengesetz-vollzugsverordnung-vv-epg",
-   "path": "viii-a-61-2-epidemiengesetz-vollzugsverordnung-vv-epg",
+   "path": "viii/viii-a-61-2-epidemiengesetz-vollzugsverordnung-vv-epg",
    "id": "SBE SBE 2015 55",
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "viii-a-61-5-kantonale-hartefallmassnahmenverordnung-khfmv",
-   "path": "viii-a-61-5-kantonale-hartefallmassnahmenverordnung-khfmv",
+   "path": "viii/viii-a-61-5-kantonale-hartefallmassnahmenverordnung-khfmv",
    "id": "SBE SBE 2020 51",
    "eli": null,
    "title": "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "viii-a-61-6-schutzschirm-verordnung-kssv",
-   "path": "viii-a-61-6-schutzschirm-verordnung-kssv",
+   "path": "viii/viii-a-61-6-schutzschirm-verordnung-kssv",
    "id": "SBE SBE 2021 16",
    "eli": null,
    "title": "Kantonale Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "viii-a-211-1-spitalverordnung-spitalv",
-   "path": "viii-a-211-1-spitalverordnung-spitalv",
+   "path": "viii/viii-a-211-1-spitalverordnung-spitalv",
    "id": "SBE SBE XI/7 461",
    "eli": null,
    "title": "Verordnung über das Kantonsspital Glarus",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "viii-b-1-4-umweltschutzverordnung-usv",
-   "path": "viii-b-1-4-umweltschutzverordnung-usv",
+   "path": "viii/viii-b-1-4-umweltschutzverordnung-usv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Kantonalen Umweltschutzgesetz",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "viii-b-1-4-1",
-   "path": "viii-b-1-4-1",
+   "path": "viii/viii-b-1-4-1",
    "id": "SBE SBE IX/7 383",
    "eli": null,
    "title": "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "viii-b-1-4-2-neobiotaverordnung-nbv",
-   "path": "viii-b-1-4-2-neobiotaverordnung-nbv",
+   "path": "viii/viii-b-1-4-2-neobiotaverordnung-nbv",
    "id": "SBE SBE 2022 26",
    "eli": null,
    "title": "Verordnung über die Meldung und Bekämpfung invasiver gebietsfremder Organismen",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "viii-b-1-5",
-   "path": "viii-b-1-5",
+   "path": "viii/viii-b-1-5",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP)",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "viii-b-1-6",
-   "path": "viii-b-1-6",
+   "path": "viii/viii-b-1-6",
    "id": "SBE SBE IV/5 357",
    "eli": null,
    "title": "Verordnung über die Mindesthöhe von Kaminen",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "viii-b-3-4-deponieabgabeverordnung-dav",
-   "path": "viii-b-3-4-deponieabgabeverordnung-dav",
+   "path": "viii/viii-b-3-4-deponieabgabeverordnung-dav",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "viii-b-3-5-nachsorgeverordnung-nasv",
-   "path": "viii-b-3-5-nachsorgeverordnung-nasv",
+   "path": "viii/viii-b-3-5-nachsorgeverordnung-nasv",
    "id": "SBE SBE 2023 47",
    "eli": null,
    "title": "Verordnung über die Abgaben für die Nachsorge von Deponien",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "viii-b-6-1",
-   "path": "viii-b-6-1",
+   "path": "viii/viii-b-6-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Öl-, Chemie- und Strahlenwehr",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "viii-b-21-4-gewasserschutzverordnung-gschv",
-   "path": "viii-b-21-4-gewasserschutzverordnung-gschv",
+   "path": "viii/viii-b-21-4-gewasserschutzverordnung-gschv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "viii-b-21-5",
-   "path": "viii-b-21-5",
+   "path": "viii/viii-b-21-5",
    "id": "SBE SBE XI/7 473",
    "eli": null,
    "title": "Verordnung über den Gewässerrenaturierungsfonds",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "viii-b-21-6-dungerbelastungsverordnung-dbv",
-   "path": "viii-b-21-6-dungerbelastungsverordnung-dbv",
+   "path": "viii/viii-b-21-6-dungerbelastungsverordnung-dbv",
    "id": "SBE SBE VI/4 297",
    "eli": null,
    "title": "Verordnung über die zulässige Düngerbelastung in der Landwirtschaft",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "viii-c-21-1-1",
-   "path": "viii-c-21-1-1",
+   "path": "viii/viii-c-21-1-1",
    "id": "SBE SBE IX/7 391",
    "eli": null,
    "title": "Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "viii-c-21-2",
-   "path": "viii-c-21-2",
+   "path": "viii/viii-c-21-2",
    "id": "SBE SBE VIII/7 392",
    "eli": null,
    "title": "Verordnung über die Gebühren des kantonalen Arbeitsinspektorats",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "viii-c-22-1",
-   "path": "viii-c-22-1",
+   "path": "viii/viii-c-22-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "viii-c-23-1",
-   "path": "viii-c-23-1",
+   "path": "viii/viii-c-23-1",
    "id": "SBE SBE X/6 364",
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "viii-c-32-1",
-   "path": "viii-c-32-1",
+   "path": "viii/viii-c-32-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "viii-c-32-2-voaa",
-   "path": "viii-c-32-2-voaa",
+   "path": "viii/viii-c-32-2-voaa",
    "id": "SBE SBE IV/4 290",
    "eli": null,
    "title": "Verordnung über den Vollzug der Bundesgesetzgebung über Zulassung und Erwerbstätigkeit ausländischer Arbeitskräfte",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "viii-c-33-3",
-   "path": "viii-c-33-3",
+   "path": "viii/viii-c-33-3",
    "id": "SBE SBE IX/7 395",
    "eli": null,
    "title": "Verordnung zum Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "viii-d-5-2-vvo-eg-famzg",
-   "path": "viii-d-5-2-vvo-eg-famzg",
+   "path": "viii/viii-d-5-2-vvo-eg-famzg",
    "id": "SBE SBE XI/1 46",
    "eli": null,
    "title": "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "viii-d-6-2-1",
-   "path": "viii-d-6-2-1",
+   "path": "viii/viii-d-6-2-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "viii-d-6-3",
-   "path": "viii-d-6-3",
+   "path": "viii/viii-d-6-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Arbeitslosenkasse des Kantons Glarus",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "viii-d-6-5",
-   "path": "viii-d-6-5",
+   "path": "viii/viii-d-6-5",
    "id": "SBE SBE IX/7 398",
    "eli": null,
    "title": "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "viii-d-13-2-kantonale-erganzungsleistungsverordnung-kelv",
-   "path": "viii-d-13-2-kantonale-erganzungsleistungsverordnung-kelv",
+   "path": "viii/viii-d-13-2-kantonale-erganzungsleistungsverordnung-kelv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "viii-d-21-2-pramienverbilligungsvollzugsverordnung-vv-pv",
-   "path": "viii-d-21-2-pramienverbilligungsvollzugsverordnung-vv-pv",
+   "path": "viii/viii-d-21-2-pramienverbilligungsvollzugsverordnung-vv-pv",
    "id": "SBE SBE XII/3 176",
    "eli": null,
    "title": "Verordnung über den Vollzug der Prämienverbilligung",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "viii-d-21-3-pramienverbilligungsverordnung-pvv",
-   "path": "viii-d-21-3-pramienverbilligungsverordnung-pvv",
+   "path": "viii/viii-d-21-3-pramienverbilligungsverordnung-pvv",
    "id": "SBE SBE IX/3 180",
    "eli": null,
    "title": "Verordnung über die Prämienverbilligung",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "viii-d-21-9-kantonale-hochstzahlenverordnung-khzv",
-   "path": "viii-d-21-9-kantonale-hochstzahlenverordnung-khzv",
+   "path": "viii/viii-d-21-9-kantonale-hochstzahlenverordnung-khzv",
    "id": "SBE SBE 2023 26",
    "eli": null,
    "title": "Kantonale Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "viii-e-21-4-asyl-und-fluchtlingsverordnung-afv",
-   "path": "viii-e-21-4-asyl-und-fluchtlingsverordnung-afv",
+   "path": "viii/viii-e-21-4-asyl-und-fluchtlingsverordnung-afv",
    "id": "SBE SBE 2016 26",
    "eli": null,
    "title": "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "viii-e-21-4-1-asylsozialhilfeverordnung-asylshv",
-   "path": "viii-e-21-4-1-asylsozialhilfeverordnung-asylshv",
+   "path": "viii/viii-e-21-4-1-asylsozialhilfeverordnung-asylshv",
    "id": "SBE SBE 2025 50",
    "eli": null,
    "title": "Verordnung über die reduzierte Sozialhilfe im Asyl- und Flüchtlingsbereich",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "viii-e-21-5-sozialhilfeverordnung-shv",
-   "path": "viii-e-21-5-sozialhilfeverordnung-shv",
+   "path": "viii/viii-e-21-5-sozialhilfeverordnung-shv",
    "id": "SBE SBE 2022 20",
    "eli": null,
    "title": "Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "viii-e-21-6",
-   "path": "viii-e-21-6",
+   "path": "viii/viii-e-21-6",
    "id": "SBE SBE VIII/5 263",
    "eli": null,
    "title": "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "viii-e-21-10-alimentenhilfeverordnung-alvo",
-   "path": "viii-e-21-10-alimentenhilfeverordnung-alvo",
+   "path": "viii/viii-e-21-10-alimentenhilfeverordnung-alvo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Alimentenhilfe",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "viii-e-23-2",
-   "path": "viii-e-23-2",
+   "path": "viii/viii-e-23-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "viii-e-25-1",
-   "path": "viii-e-25-1",
+   "path": "viii/viii-e-25-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Rosa-Hefti-Fonds",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "viii-e-25-2",
-   "path": "viii-e-25-2",
+   "path": "viii/viii-e-25-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über den A.-Bremicker-Fonds",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "viii-e-25-3",
-   "path": "viii-e-25-3",
+   "path": "viii/viii-e-25-3",
    "id": "SBE SBE XI/4 272",
    "eli": null,
    "title": "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "viii-e-25-4",
-   "path": "viii-e-25-4",
+   "path": "viii/viii-e-25-4",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Dr.-Emilia-Mercier-Fonds für Gehörlose",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "viii-e-25-5",
-   "path": "viii-e-25-5",
+   "path": "viii/viii-e-25-5",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Beiträge aus dem Fonds für psychisch Kranke",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "viii-e-25-6",
-   "path": "viii-e-25-6",
+   "path": "viii/viii-e-25-6",
    "id": "SBE SBE 2013 51",
    "eli": null,
    "title": "Sozialfondsverordnung",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "i-a-2-1",
-   "path": "i-a-2-1",
+   "path": "i/i-a-2-1",
    "id": "SBE N 23 1331",
    "eli": null,
    "title": "Beschluss über die Landesfarben und das Landeswappen",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "ii-b-1-1",
-   "path": "ii-b-1-1",
+   "path": "ii/ii-b-1-1",
    "id": "SBE SBE X/2 93",
    "eli": null,
    "title": "Beschluss über den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "ii-b-1-2-rahmenvereinbarung-irv",
-   "path": "ii-b-1-2-rahmenvereinbarung-irv",
+   "path": "ii/ii-b-1-2-rahmenvereinbarung-irv",
    "id": "SBE SBE X/2 93",
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "ii-d-2-1",
-   "path": "ii-d-2-1",
+   "path": "ii/ii-d-2-1",
    "id": null,
    "eli": null,
    "title": "Stiftungsurkunde für die Glarner Pensionskasse",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "ii-g-1-1-1",
-   "path": "ii-g-1-1-1",
+   "path": "ii/ii-g-1-1-1",
    "id": "SBE SBE 2024 02",
    "eli": null,
    "title": "Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "ii-g-1-2",
-   "path": "ii-g-1-2",
+   "path": "ii/ii-g-1-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "ii-g-1-2-1-ivob",
-   "path": "ii-g-1-2-1-ivob",
+   "path": "ii/ii-g-1-2-1-ivob",
    "id": "SBE SBE 2024 04",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "ii-g-1-3",
-   "path": "ii-g-1-3",
+   "path": "ii/ii-g-1-3",
    "id": "SBE SBE VII/5 182",
    "eli": null,
    "title": "Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "ii-g-1-4",
-   "path": "ii-g-1-4",
+   "path": "ii/ii-g-1-4",
    "id": "SBE SBE VII/4 183",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH)",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "ii-g-2-1-eg-ivob",
-   "path": "ii-g-2-1-eg-ivob",
+   "path": "ii/ii-g-2-1-eg-ivob",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "iii-a-6",
-   "path": "iii-a-6",
+   "path": "iii/iii-a-6",
    "id": "SBE SBE V/3 107",
    "eli": null,
    "title": "Zeugentarif des Kantons Glarus",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "iii-b-1-3",
-   "path": "iii-b-1-3",
+   "path": "iii/iii-b-1-3",
    "id": "SBE LB 4 85",
    "eli": null,
    "title": "Beschluss betreffend die Aufbewahrung und Verwaltung der Sparhefte bevormundeter Personen",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "iii-b-4-2-ivbsa",
-   "path": "iii-b-4-2-ivbsa",
+   "path": "iii/iii-b-4-2-ivbsa",
    "id": "SBE SBE X/6 341",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "iii-b-4-2-2",
-   "path": "iii-b-4-2-2",
+   "path": "iii/iii-b-4-2-2",
    "id": "SBE SBE XII/1 3",
    "eli": null,
    "title": "Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "iii-c-1-eg-zpo",
-   "path": "iii-c-1-eg-zpo",
+   "path": "iii/iii-c-1-eg-zpo",
    "id": "SBE SBE XI/6 409",
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Zivilprozessordnung",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "iii-f-1-eg-stpo",
-   "path": "iii-f-1-eg-stpo",
+   "path": "iii/iii-f-1-eg-stpo",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "iii-f-4",
-   "path": "iii-f-4",
+   "path": "iii/iii-f-4",
    "id": "SBE SBE X/3 159",
    "eli": null,
    "title": "Beschluss über den Beitritt zum Konkordat vom 29. Oktober 2004 der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "iii-f-4-1",
-   "path": "iii-f-4-1",
+   "path": "iii/iii-f-4-1",
    "id": "SBE SBE X/3 159",
    "eli": null,
    "title": "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "iii-g-3",
-   "path": "iii-g-3",
+   "path": "iii/iii-g-3",
    "id": "SBE SBE III/4 280",
    "eli": null,
    "title": "Beschluss über die Inkraftsetzung des Verwaltungsrechtspflegegesetzes und der damit zusammenhängenden Anpassungen der Kantonsverfassung und von Gesetzen",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "iii-h-1",
-   "path": "iii-h-1",
+   "path": "iii/iii-h-1",
    "id": "SBE N 35 2599",
    "eli": null,
    "title": "Beschluss betreffend Ausrichtung von Beiträgen an unentgeltliche Rechtsauskunftsstellen",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "iii-i-4",
-   "path": "iii-i-4",
+   "path": "iii/iii-i-4",
    "id": "SBE SBE IX/1 10",
    "eli": null,
    "title": "Geschäftsordnung der Anwaltskommission",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "iii-i-5",
-   "path": "iii-i-5",
+   "path": "iii/iii-i-5",
    "id": null,
    "eli": null,
    "title": "Tarif für die Entschädigung der öffentlichen Verteidigung und der unentgeltlichen Rechtsvertretung",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "iv-a-1-3",
-   "path": "iv-a-1-3",
+   "path": "iv/iv-a-1-3",
    "id": "SBE SBE IV/4 311",
    "eli": null,
    "title": "Genehmigung der Verfassung der Evangelisch-Reformierten Landeskirche",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "iv-a-1-4",
-   "path": "iv-a-1-4",
+   "path": "iv/iv-a-1-4",
    "id": "SBE SBE IV/4 312",
    "eli": null,
    "title": "Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Glarus",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "iv-a-1-5",
-   "path": "iv-a-1-5",
+   "path": "iv/iv-a-1-5",
    "id": "SBE SBE IV/4 326",
    "eli": null,
    "title": "Genehmigung der Verfassung der römisch-katholischen Landeskirche",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "iv-a-1-6",
-   "path": "iv-a-1-6",
+   "path": "iv/iv-a-1-6",
    "id": null,
    "eli": null,
    "title": "Verfassung des Verbandes der römisch-katholischen Kirchgemeinden des Kantons Glarus (römisch-katholische Landeskirche)",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "iv-a-21-1",
-   "path": "iv-a-21-1",
+   "path": "iv/iv-a-21-1",
    "id": null,
    "eli": null,
    "title": "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "iv-a-22-1-berufseinfuhrungsvereinbarung-bev",
-   "path": "iv-a-22-1-berufseinfuhrungsvereinbarung-bev",
+   "path": "iv/iv-a-22-1-berufseinfuhrungsvereinbarung-bev",
    "id": "SBE SBE 2025 28",
    "eli": null,
    "title": "Vereinbarung zwischen der Diözese Chur und den staatskirchenrechtlichen Organisationen der Bistumskantone Uri, Schwyz, Ob- und Nidwalden, Glarus und Graubünden über die Berufseinführung im Bistum Chur",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "iv-b-1-7",
-   "path": "iv-b-1-7",
+   "path": "iv/iv-b-1-7",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "iv-b-1-8",
-   "path": "iv-b-1-8",
+   "path": "iv/iv-b-1-8",
    "id": "SBE N 35 2554",
    "eli": null,
    "title": "Beitritt des Kantons Glarus zum Konkordat über die Schulkoordination",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "iv-b-1-12-2",
-   "path": "iv-b-1-12-2",
+   "path": "iv/iv-b-1-12-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "iv-b-4-5-1-maturitatsanerkennungsreglement-mar",
-   "path": "iv-b-4-5-1-maturitatsanerkennungsreglement-mar",
+   "path": "iv/iv-b-4-5-1-maturitatsanerkennungsreglement-mar",
    "id": "SBE SBE VI/1 1",
    "eli": null,
    "title": "Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "iv-b-7-2-interkantonale-universitatsvereinbarung-iuv",
-   "path": "iv-b-7-2-interkantonale-universitatsvereinbarung-iuv",
+   "path": "iv/iv-b-7-2-interkantonale-universitatsvereinbarung-iuv",
    "id": "SBE SBE VII/1 21",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "iv-b-7-3-hochschulkonkordat",
-   "path": "iv-b-7-3-hochschulkonkordat",
+   "path": "iv/iv-b-7-3-hochschulkonkordat",
    "id": "SBE SBE 2019 35",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "iv-b-33-1-harmos-konkordat",
-   "path": "iv-b-33-1-harmos-konkordat",
+   "path": "iv/iv-b-33-1-harmos-konkordat",
    "id": "SBE SBE X/7 489",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "iv-b-51-4-schulordnung-gibgl-sogibgl",
-   "path": "iv-b-51-4-schulordnung-gibgl-sogibgl",
+   "path": "iv/iv-b-51-4-schulordnung-gibgl-sogibgl",
    "id": "SBE SBE XI/1 40",
    "eli": null,
    "title": "Schulordnung der Gewerblich-industriellen Berufsfachschule in Ziegelbrücke",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "iv-b-51-5-schulordnung-kbs-glarus",
-   "path": "iv-b-51-5-schulordnung-kbs-glarus",
+   "path": "iv/iv-b-51-5-schulordnung-kbs-glarus",
    "id": "SBE SBE XI/1 34",
    "eli": null,
    "title": "Schulordnung der Kaufmännischen Berufsfachschule Glarus",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "iv-b-51-9-schulordnung-bzgs-sobzgs",
-   "path": "iv-b-51-9-schulordnung-bzgs-sobzgs",
+   "path": "iv/iv-b-51-9-schulordnung-bzgs-sobzgs",
    "id": "SBE SBE 2022 22",
    "eli": null,
    "title": "Schulordnung Bildungszentrum Gesundheit und Soziales",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "iv-b-71-1-fhv",
-   "path": "iv-b-71-1-fhv",
+   "path": "iv/iv-b-71-1-fhv",
    "id": "SBE SBE IX/2 66",
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "iv-b-71-2",
-   "path": "iv-b-71-2",
+   "path": "iv/iv-b-71-2",
    "id": "SBE SBE 2019 42",
    "eli": null,
    "title": "Vereinbarung über die «Ost – Ostschweizer Fachhochschule»",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "iv-c-2-3",
-   "path": "iv-c-2-3",
+   "path": "iv/iv-c-2-3",
    "id": "SBE SBE XII/3 162",
    "eli": null,
    "title": "Berufsauftrag für die Lehrpersonen der Volksschule",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "iv-c-2-5",
-   "path": "iv-c-2-5",
+   "path": "iv/iv-c-2-5",
    "id": "SBE SBE 2013 28",
    "eli": null,
    "title": "Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "iv-e-3",
-   "path": "iv-e-3",
+   "path": "iv/iv-e-3",
    "id": "SBE LB 5 324",
    "eli": null,
    "title": "Joh. Rudolf Marty-Stiftung",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "iv-e-10",
-   "path": "iv-e-10",
+   "path": "iv/iv-e-10",
    "id": "SBE SBE 2013 40",
    "eli": null,
    "title": "Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "iv-g-1-2",
-   "path": "iv-g-1-2",
+   "path": "iv/iv-g-1-2",
    "id": null,
    "eli": null,
    "title": "Kantonale Natur- und Heimatschutzverordnung",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "iv-g-5-1",
-   "path": "iv-g-5-1",
+   "path": "iv/iv-g-5-1",
    "id": null,
    "eli": null,
    "title": "Beschluss über den Schutz der Torfstichseen und ihrer Umgebung",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "iv-g-5-2",
-   "path": "iv-g-5-2",
+   "path": "iv/iv-g-5-2",
    "id": null,
    "eli": null,
    "title": "Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "iv-g-5-3-schutzbeschluss-feldbach",
-   "path": "iv-g-5-3-schutzbeschluss-feldbach",
+   "path": "iv/iv-g-5-3-schutzbeschluss-feldbach",
    "id": null,
    "eli": null,
    "title": "Beschluss über den Schutz des Amphibienlaichgebietes «Feldbach» Mollis",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "iv-g-5-4",
-   "path": "iv-g-5-4",
+   "path": "iv/iv-g-5-4",
    "id": null,
    "eli": null,
    "title": "Beschluss über den Schutz des Auenobjektes «Hinter Klöntal»",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "iv-g-5-5",
-   "path": "iv-g-5-5",
+   "path": "iv/iv-g-5-5",
    "id": null,
    "eli": null,
    "title": "Beschluss über den Schutz der «Lochsite», Gemeinde Sool",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "iv-g-5-6",
-   "path": "iv-g-5-6",
+   "path": "iv/iv-g-5-6",
    "id": null,
    "eli": null,
    "title": "Beschluss über den Schutz des Äschensees in Elm",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "iv-g-5-8",
-   "path": "iv-g-5-8",
+   "path": "iv/iv-g-5-8",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Beschluss über den Schutz des Rieterwaldes, Mollis",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "iv-g-5-9-schutzbeschluss-landig",
-   "path": "iv-g-5-9-schutzbeschluss-landig",
+   "path": "iv/iv-g-5-9-schutzbeschluss-landig",
    "id": "SBE SBE 2022 68",
    "eli": null,
    "title": "Beschluss über den Schutz der Landig am Linthkanal",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "iv-g-5-10-schutzbeschluss-chli-gasitschachen",
-   "path": "iv-g-5-10-schutzbeschluss-chli-gasitschachen",
+   "path": "iv/iv-g-5-10-schutzbeschluss-chli-gasitschachen",
    "id": "SBE SBE 2025 12",
    "eli": null,
    "title": "Beschluss über den Schutz des Chli Gäsitschachens",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "ix-a-2",
-   "path": "ix-a-2",
+   "path": "ix/ix-a-2",
    "id": "SBE N 37 2713",
    "eli": null,
    "title": "Beschluss über Massnahmen zur wirtschaftlichen Förderung des Kantons Glarus",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "ix-b-22-8",
-   "path": "ix-b-22-8",
+   "path": "ix/ix-b-22-8",
    "id": "SBE SBE XII/4 231",
    "eli": null,
    "title": "Gebührentarif für Geldspiel- und Unterhaltungsautomaten sowie Spielsalons",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "ix-b-24-3-gsk",
-   "path": "ix-b-24-3-gsk",
+   "path": "ix/ix-b-24-3-gsk",
    "id": "SBE SBE X/2 102",
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "ix-b-24-4-ikv-2020",
-   "path": "ix-b-24-4-ikv-2020",
+   "path": "ix/ix-b-24-4-ikv-2020",
    "id": "SBE SBE X/2 103",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "ix-d-7-1",
-   "path": "ix-d-7-1",
+   "path": "ix/ix-d-7-1",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag Landwirtschaft",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "ix-d-631-4",
-   "path": "ix-d-631-4",
+   "path": "ix/ix-d-631-4",
    "id": "SBE SBE 2016 05",
    "eli": null,
    "title": "Interkantonale Vereinbarung zur Aufhebung des Viehhandelskonkordats (Interkantonale Übereinkunft über den Viehhandel vom 13. September 1943)",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "ix-e-2-1",
-   "path": "ix-e-2-1",
+   "path": "ix/ix-e-2-1",
    "id": "SBE SBE IV/6 480",
    "eli": null,
    "title": "Beschluss über den Beitritt zur Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) und über die Gewährung eines Baukredites von 175 500 Franken",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "ix-e-2-3",
-   "path": "ix-e-2-3",
+   "path": "ix/ix-e-2-3",
    "id": "SBE SBE XI/8 493",
    "eli": null,
    "title": "Dienstinstruktion für die Revierförster",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "v-a-12-1",
-   "path": "v-a-12-1",
+   "path": "v/v-a-12-1",
    "id": "SBE SBE I/2 41",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "v-a-12-1-2",
-   "path": "v-a-12-1-2",
+   "path": "v/v-a-12-1-2",
    "id": "SBE SBE I/2 41",
    "eli": null,
    "title": "Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "v-a-12-2",
-   "path": "v-a-12-2",
+   "path": "v/v-a-12-2",
    "id": "SBE SBE XI/2 138",
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "v-a-12-2-1",
-   "path": "v-a-12-2-1",
+   "path": "v/v-a-12-2-1",
    "id": "SBE SBE XI/2 138",
    "eli": null,
    "title": "Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "v-a-12-3-viclas-konkordat",
-   "path": "v-a-12-3-viclas-konkordat",
+   "path": "v/v-a-12-3-viclas-konkordat",
    "id": "SBE SBE XII/2 89",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "v-a-12-3-1",
-   "path": "v-a-12-3-1",
+   "path": "v/v-a-12-3-1",
    "id": "SBE SBE XII",
    "eli": null,
    "title": "Beitritt zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "v-d-1-3",
-   "path": "v-d-1-3",
+   "path": "v/v-d-1-3",
    "id": "SBE SBE XII/1 22",
    "eli": null,
    "title": "Prämientarif für die Versicherung im Monopol",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "v-d-1-6",
-   "path": "v-d-1-6",
+   "path": "v/v-d-1-6",
    "id": "SBE SBE I/7 230",
    "eli": null,
    "title": "Beschluss über den Beitritt der Kantonalen Sachversicherung zum Schweizerischen Pool für Erdbebenversicherung",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "vi-c-1-5-1",
-   "path": "vi-c-1-5-1",
+   "path": "vi/vi-c-1-5-1",
    "id": "SBE SBE IX/1 31",
    "eli": null,
    "title": "Beschluss über Höhe und Verfahren der Bezugsprovision bei der Quellensteuer",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "vi-d-2",
-   "path": "vi-d-2",
+   "path": "vi/vi-d-2",
    "id": "SBE SBE 2018 37",
    "eli": null,
    "title": "Übersicht über die Gegenrechtsvereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "vi-d-4",
-   "path": "vi-d-4",
+   "path": "vi/vi-d-4",
    "id": "SBE SBE 2018 38",
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "vi-e-1-1",
-   "path": "vi-e-1-1",
+   "path": "vi/vi-e-1-1",
    "id": "SBE N 38 2795",
    "eli": null,
    "title": "Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung vom 22. November 1973 über den Salzverkauf in der Schweiz",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "vi-e-1-2",
-   "path": "vi-e-1-2",
+   "path": "vi/vi-e-1-2",
    "id": "SBE N 38 2796",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "vi-e-22-1",
-   "path": "vi-e-22-1",
+   "path": "vi/vi-e-22-1",
    "id": "SBE SBE I/11 399",
    "eli": null,
    "title": "Beschluss über den Schutz von Vögeln",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "vi-e-22-3",
-   "path": "vi-e-22-3",
+   "path": "vi/vi-e-22-3",
    "id": "SBE LB 5 197",
    "eli": null,
    "title": "Bannbezirksgrenzen",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "vi-e-22-4",
-   "path": "vi-e-22-4",
+   "path": "vi/vi-e-22-4",
    "id": "SBE SBE VII/1 15",
    "eli": null,
    "title": "Beschluss über die Schaffung von Schongebieten für Feldhasen",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "vi-e-22-5",
-   "path": "vi-e-22-5",
+   "path": "vi/vi-e-22-5",
    "id": "SBE SBE I/11 400",
    "eli": null,
    "title": "Beschluss über Schongebiete für Murmeltiere",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "vi-e-22-6",
-   "path": "vi-e-22-6",
+   "path": "vi/vi-e-22-6",
    "id": "SBE SBE I/11 396",
    "eli": null,
    "title": "Beschluss über die Bannung des Gebietes Bergli–Bitziberg in der Gemeinde Glarus gegen jegliche Jagd",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "vi-e-331-1",
-   "path": "vi-e-331-1",
+   "path": "vi/vi-e-331-1",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "vi-e-331-3",
-   "path": "vi-e-331-3",
+   "path": "vi/vi-e-331-3",
    "id": "SBE SBE XI/8 497",
    "eli": null,
    "title": "Ausführungsbestimmungen über die Fischerei im Linthkanal",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "vi-e-331-4",
-   "path": "vi-e-331-4",
+   "path": "vi/vi-e-331-4",
    "id": "SBE SBE XI/8 502",
    "eli": null,
    "title": "Ausführungsbestimmungen über die Fischerei im Walensee",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "vi-e-331-5",
-   "path": "vi-e-331-5",
+   "path": "vi/vi-e-331-5",
    "id": "SBE SBE IX/6 273",
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "vi-e-332-1",
-   "path": "vi-e-332-1",
+   "path": "vi/vi-e-332-1",
    "id": "SBE N 9 512",
    "eli": null,
    "title": "Vereinbarung zwischen der Regierung des Kantons Glarus und den Kraftwerken Sernf-Niederenbach AG Schwanden (SN) über die Fischerei im Stausee in der Garichte und im Regulierweiher in der Höfliegg in Engi",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "vi-f-1",
-   "path": "vi-f-1",
+   "path": "vi/vi-f-1",
    "id": "SBE LB 1 214",
    "eli": null,
    "title": "Beschluss betreffend Beteiligung des Kantons Glarus bei der Schweizerischen Nationalbank",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "vii-b-2-3",
-   "path": "vii-b-2-3",
+   "path": "vii/vii-b-2-3",
    "id": null,
    "eli": null,
    "title": "Beschluss über die Gewährung eines Kredites von 92 Mio. Franken für die Gesamtsanierung des Kantonsspitals",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "vii-b-2-4",
-   "path": "vii-b-2-4",
+   "path": "vii/vii-b-2-4",
    "id": "SBE SBE VII/9 485",
    "eli": null,
    "title": "Beschluss über die Gewährung eines Kantonsbeitrages von 13,5 Millionen Franken zur Gesamterneuerung des Sportzentrums Glarner Unterland (SGU)",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "vii-b-2-5",
-   "path": "vii-b-2-5",
+   "path": "vii/vii-b-2-5",
    "id": "SBE SBE VIII/8 448",
    "eli": null,
    "title": "Beschluss über die Gewährung eines Kredites von 14,77 Millionen Franken für den Neubau der Mensa und für die Sanierung des Hauptgebäudes der Kantonalen Gewerblichen Berufsschule Ziegelbrücke",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "vii-b-2-9",
-   "path": "vii-b-2-9",
+   "path": "vii/vii-b-2-9",
    "id": "SBE SBE VI/1 42",
    "eli": null,
    "title": "Beschluss über die Erteilung eines Kredites von 9'415'000 Franken an die Braunwald-Standseilbahn AG für Erneuerungsarbeiten",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "vii-b-55-1",
-   "path": "vii-b-55-1",
+   "path": "vii/vii-b-55-1",
    "id": "SBE SBE VIII/4 219",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Interkantonalen Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "vii-b-55-2",
-   "path": "vii-b-55-2",
+   "path": "vii/vii-b-55-2",
    "id": "SBE SBE VIII/4 219",
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "vii-b-55-3",
-   "path": "vii-b-55-3",
+   "path": "vii/vii-b-55-3",
    "id": "SBE SBE IX/2 45",
    "eli": null,
    "title": "Organisationsreglement zum Linthkonkordat",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "vii-b-55-4",
-   "path": "vii-b-55-4",
+   "path": "vii/vii-b-55-4",
    "id": "SBE SBE IX/2 48",
    "eli": null,
    "title": "Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "vii-b-55-5",
-   "path": "vii-b-55-5",
+   "path": "vii/vii-b-55-5",
    "id": "SBE SBE IX/2 59",
    "eli": null,
    "title": "Verordnung über die Benutzung der Strassen des Linthwerkes",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "vii-b-531-1",
-   "path": "vii-b-531-1",
+   "path": "vii/vii-b-531-1",
    "id": null,
    "eli": null,
    "title": "Beschluss über Verwertung von Wasserkräften im Kanton Glarus",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "vii-b-531-2",
-   "path": "vii-b-531-2",
+   "path": "vii/vii-b-531-2",
    "id": "SBE LB 2 213",
    "eli": null,
    "title": "Beschluss betreffend die Wasserkraft des Löntsch",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "vii-b-531-3",
-   "path": "vii-b-531-3",
+   "path": "vii/vii-b-531-3",
    "id": null,
    "eli": null,
    "title": "Beschluss betreffend die Beteiligung des Kantons Glarus beim Erwerb der Kraftwerke Beznau-Löntsch",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "vii-b-531-4",
-   "path": "vii-b-531-4",
+   "path": "vii/vii-b-531-4",
    "id": "SBE N 21 1201",
    "eli": null,
    "title": "Beschluss betreffend die Beteiligung des Landes an der Kraftwerke Linth-Limmern AG",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "vii-c-11-2",
-   "path": "vii-c-11-2",
+   "path": "vii/vii-c-11-2",
    "id": "SBE keine Angabe",
    "eli": null,
    "title": "Strassenverzeichnis Kantonsstrassen",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "vii-c-11-4",
-   "path": "vii-c-11-4",
+   "path": "vii/vii-c-11-4",
    "id": "SBE N 39 2907",
    "eli": null,
    "title": "Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "vii-c-11-5",
-   "path": "vii-c-11-5",
+   "path": "vii/vii-c-11-5",
    "id": "SBE SBE XI/5 325",
    "eli": null,
    "title": "Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "vii-d-41-1",
-   "path": "vii-d-41-1",
+   "path": "vii/vii-d-41-1",
    "id": "SBE SBE I/11 369",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "vii-d-41-2",
-   "path": "vii-d-41-2",
+   "path": "vii/vii-d-41-2",
    "id": "SBE SBE I/11 369",
    "eli": null,
    "title": "Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "vii-e-2",
-   "path": "vii-e-2",
+   "path": "vii/vii-e-2",
    "id": "SBE SBE X/2 118",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug der privaten Kontrolle im Energiebereich",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "vii-e-2-1",
-   "path": "vii-e-2-1",
+   "path": "vii/vii-e-2-1",
    "id": "SBE SBE XII/5",
    "eli": null,
    "title": "Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "viii-a-1-4-ivhsm",
-   "path": "viii-a-1-4-ivhsm",
+   "path": "viii/viii-a-1-4-ivhsm",
    "id": "SBE SBE 2018 39",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die hochspezialisierte Medizin",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "viii-a-1-6-pbv",
-   "path": "viii-a-1-6-pbv",
+   "path": "viii/viii-a-1-6-pbv",
    "id": "SBE SBE 2022 55",
    "eli": null,
    "title": "Pflege- und Betreuungsverordnung",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "viii-a-3-2",
-   "path": "viii-a-3-2",
+   "path": "viii/viii-a-3-2",
    "id": "SBE SBE 2016 12",
    "eli": null,
    "title": "Beitritt zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "viii-a-3-3-weiterbildungsfinanzierungsvereinbarung-wfv",
-   "path": "viii-a-3-3-weiterbildungsfinanzierungsvereinbarung-wfv",
+   "path": "viii/viii-a-3-3-weiterbildungsfinanzierungsvereinbarung-wfv",
    "id": "SBE SBE 2022 11",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "viii-a-3-6-nareg-vo",
-   "path": "viii-a-3-6-nareg-vo",
+   "path": "viii/viii-a-3-6-nareg-vo",
    "id": "SBE SBE 2018 44",
    "eli": null,
    "title": "Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren zum Register über die Gesundheitsfachpersonen NAREG",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "viii-a-3-7",
-   "path": "viii-a-3-7",
+   "path": "viii/viii-a-3-7",
    "id": "SBE SBE 2018 45",
    "eli": null,
    "title": "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "viii-a-3-8",
-   "path": "viii-a-3-8",
+   "path": "viii/viii-a-3-8",
    "id": "SBE SBE 2018 42",
    "eli": null,
    "title": "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "viii-a-3-9",
-   "path": "viii-a-3-9",
+   "path": "viii/viii-a-3-9",
    "id": "SBE SBE 2018 43",
    "eli": null,
    "title": "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "viii-a-3-10-verordnung-ausland-gdk-vo-ausland-gdk",
-   "path": "viii-a-3-10-verordnung-ausland-gdk-vo-ausland-gdk",
+   "path": "viii/viii-a-3-10-verordnung-ausland-gdk-vo-ausland-gdk",
    "id": "SBE SBE 2018 46",
    "eli": null,
    "title": "Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "viii-a-22-2",
-   "path": "viii-a-22-2",
+   "path": "viii/viii-a-22-2",
    "id": "SBE SBE II/9 437",
    "eli": null,
    "title": "Beschluss über die Gewährung von Beiträgen an die bauliche Sanierung der Höhenklinik Braunwald",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "viii-b-3-1",
-   "path": "viii-b-3-1",
+   "path": "viii/viii-b-3-1",
    "id": "SBE, Beschluss vom 1994-09-06",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "viii-b-3-2",
-   "path": "viii-b-3-2",
+   "path": "viii/viii-b-3-2",
    "id": "SBE SBE VI/2 106",
    "eli": null,
    "title": "Statuten des Zweckverbandes für die Kehrichtverwertung im Linthgebiet",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "viii-b-3-3-zag",
-   "path": "viii-b-3-3-zag",
+   "path": "viii/viii-b-3-3-zag",
    "id": null,
    "eli": null,
    "title": "Statuten des Zweckverbandes Abfallentsorgung Glarnerland",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "viii-b-4-2",
-   "path": "viii-b-4-2",
+   "path": "viii/viii-b-4-2",
    "id": "SBE SBE 2020 20",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Bereich Schalldämmung von Gebäuden",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "viii-b-21-5-1-gewasserrenaturierungsfonds-beitragsverordnung-grfbv",
-   "path": "viii-b-21-5-1-gewasserrenaturierungsfonds-beitragsverordnung-grfbv",
+   "path": "viii/viii-b-21-5-1-gewasserrenaturierungsfonds-beitragsverordnung-grfbv",
    "id": "SBE SBE 2020 35",
    "eli": null,
    "title": "Verordnung über die Beiträge aus dem Gewässerrenaturierungsfonds",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "viii-b-22-1-1",
-   "path": "viii-b-22-1-1",
+   "path": "viii/viii-b-22-1-1",
    "id": "SBE, Beschluss vom 1977-07-19",
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "viii-b-22-1-2",
-   "path": "viii-b-22-1-2",
+   "path": "viii/viii-b-22-1-2",
    "id": "SBE SBE 2013 02",
    "eli": null,
    "title": "Statuten Abwasserverband Glarnerland",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "viii-b-22-4-1",
-   "path": "viii-b-22-4-1",
+   "path": "viii/viii-b-22-4-1",
    "id": "SBE, Beschluss vom 1980-12-02",
    "eli": null,
    "title": "Vereinbarung über den Abwasserverband Mühlehorn-Obstalden-Murg",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "viii-b-41-1",
-   "path": "viii-b-41-1",
+   "path": "viii/viii-b-41-1",
    "id": "SBE SBE VII/3 110",
    "eli": null,
    "title": "Beschluss über die Realisierung von Lärmschutzmassnahmen an Kantonsstrassen; Gewährung von Krediten für die Jahre 1999–2004",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "viii-c-12-3-nav-hw",
-   "path": "viii-c-12-3-nav-hw",
+   "path": "viii/viii-c-12-3-nav-hw",
    "id": null,
    "eli": null,
    "title": "Kantonaler Normalarbeitsvertrag Hauswirtschaft",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "viii-d-21-7",
-   "path": "viii-d-21-7",
+   "path": "viii/viii-d-21-7",
    "id": "SBE SBE 2018 40",
    "eli": null,
    "title": "Ostschweizer Spitalvereinbarung",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "viii-d-21-8",
-   "path": "viii-d-21-8",
+   "path": "viii/viii-d-21-8",
    "id": "SBE SBE 2018 41",
    "eli": null,
    "title": "Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "viii-e-21-8-ivse",
-   "path": "viii-e-21-8-ivse",
+   "path": "viii/viii-e-21-8-ivse",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
