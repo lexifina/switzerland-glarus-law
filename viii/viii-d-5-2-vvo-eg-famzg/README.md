@@ -1,6 +1,6 @@
 # Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen
 
-VVO EG FamZG · 4 versions, from 2009-01-01 (latest in force: 2017-01-01) · <https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2>
+VVO EG FamZG · 5 versions, from 2009-01-01 (latest in force: 2027-01-01) · <https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -12,7 +12,7 @@ VVO EG FamZG · 4 versions, from 2009-01-01 (latest in force: 2017-01-01) · <ht
 | Art. 5a | [art-005a.md](art-005a.md) | 1 | 2014-09-01 |
 | Art. 6 | [art-006.md](art-006.md) | 1 | 2014-09-01 |
 | Art. 7 | [art-007.md](art-007.md) | 1 | 2013-01-01 |
-| Art. 8 | [art-008.md](art-008.md) | 1 | 2013-01-01 |
+| Art. 8 | [art-008.md](art-008.md) | 2 | 2027-01-01 |
 | Art. 9 | [art-009.md](art-009.md) | 2 | 2014-09-01 |
 | Art. 10 | [art-010.md](art-010.md) | 2 | 2014-09-01 |
 | Art. 11 | [art-011.md](art-011.md) | 1 | 2013-01-01 |

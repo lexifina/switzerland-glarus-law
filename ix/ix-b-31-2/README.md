@@ -1,6 +1,6 @@
 # Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank
 
-GS IX B/31/2 · 2 versions, from 2013-01-01 (latest in force: 2022-01-01) · <https://gesetze.gl.ch/app/de/texts_of_law/IX-B.31.2>
+GS IX B/31/2 · 3 versions, from 2013-01-01 (latest in force: 2027-01-01) · <https://gesetze.gl.ch/app/de/texts_of_law/IX-B.31.2>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -11,7 +11,7 @@ GS IX B/31/2 · 2 versions, from 2013-01-01 (latest in force: 2022-01-01) · <ht
 | Art. 5 | [art-005.md](art-005.md) | 0 |  |
 | Art. 6 | [art-006.md](art-006.md) | 0 |  |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
-| Art. 8 | [art-008.md](art-008.md) | 0 |  |
+| Art. 8 | [art-008.md](art-008.md) | 1 | 2027-01-01 |
 | Art. 9 | [art-009.md](art-009.md) | 0 |  |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |

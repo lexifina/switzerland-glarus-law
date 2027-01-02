@@ -2936,12 +2936,21 @@
    "versions": [
     {
      "from": "2023-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 30,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A%2F1%2F5/versions/2374",
+     "sha256": "0db5f7e4e36d0b77becb465be3cd24ea5a53a0375bfadd5753b60d3a54cd92bb"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 30,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A%2F1%2F5",
-     "sha256": "c5f34bd6470d30a78e1df1f705312dcf3070afb07c4887650ac0fc2be2dacc31"
+     "sha256": "895c33ea555735d0045fbfb8323d734f383536c65b3d0a215123c9452dffd72e"
     }
    ]
   },
@@ -3402,7 +3411,7 @@
      "text_as_of": null,
      "units": 71,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/633",
-     "sha256": "81b73a770cbfd6f978eba623e21717041155ee0a43b8f689871dc5a139f5b128"
+     "sha256": "c3c5bd61aa4e99d1ea755f4c1a6eac616a0f2e9485730b7625cc32f54276c1a0"
     },
     {
      "from": "2013-08-01",
@@ -3411,7 +3420,7 @@
      "text_as_of": null,
      "units": 71,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/1318",
-     "sha256": "9de3d29ccf34e98c65f2ca5c7e597037ed4c4403528e335c8811d29d40b96b34"
+     "sha256": "778b8040d4053d29225b0f099051c6f7c9c456483f3ce5a3adbbc8e977b2e337"
     },
     {
      "from": "2014-07-01",
@@ -3420,7 +3429,7 @@
      "text_as_of": null,
      "units": 72,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/1598",
-     "sha256": "abe62d4826b34d2a97192d9bc949a217b9be3ab329a3bc17fcffef06a0444bd3"
+     "sha256": "5ce57e2130ede1a3c048fb0750d3cd19f56a64c686bd1dd807c6063beae39e9a"
     },
     {
      "from": "2014-09-01",
@@ -3429,7 +3438,7 @@
      "text_as_of": null,
      "units": 72,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/1778",
-     "sha256": "ace94ff598ac893e70ad0319b4df8312e6c07a39ba7911cd016cab7b7022c596"
+     "sha256": "b55c0c4b79bac3826376ac9e9b6fc8f22e424082720ba907b1f4b2f6d5d72caf"
     },
     {
      "from": "2016-01-01",
@@ -3438,7 +3447,7 @@
      "text_as_of": null,
      "units": 72,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/1782",
-     "sha256": "89a5132997c941c9372c553bbc17a5cd147024460efcc4504d7fb76c63bd1349"
+     "sha256": "650b7350156ed119ea97f1e5163e80fdd60805f6c3b21692ab4ca584b62d12d2"
     },
     {
      "from": "2023-01-01",
@@ -3447,16 +3456,25 @@
      "text_as_of": null,
      "units": 72,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/2377",
-     "sha256": "0eaf1de25db4fa97daf676253dd669b0e3cc24a7192cccbe3c0dccbaebe22408"
+     "sha256": "360e7a1959620adf500b653a577e3526fc923a82e4db9d71160ea0be36af3db6"
     },
     {
      "from": "2025-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 72,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3/versions/2505",
+     "sha256": "af613d63dd40bbc3f104e3bca9d573bef8473266085c2c3f9fd10c9b2df5c267"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 72,
+     "units": 69,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F3",
-     "sha256": "6945a6a0375edc34c984d42f0492534936abacab999e0136a22a2429c04d0a03"
+     "sha256": "e52531221f7f50533b9844b0f6e25e9cc86f70eaa69c7e1c6d8487d1c0939e11"
     }
    ]
   },
@@ -6594,16 +6612,25 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B%2F31%2F2/versions/619",
-     "sha256": "87f2af487f2af34ab903a52331f8d1560a9a1bce591f4e4aeb9458a4eaedba08"
+     "sha256": "e9433e24864204af0ab1777dc397223266ca63db3f4e7cab4d2c0ea8430d1718"
     },
     {
      "from": "2022-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B%2F31%2F2/versions/2342",
+     "sha256": "d107f0ed805b69e432879a8d00a43b1ebb5fced3be207d648744d4287a072de1"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 12,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B%2F31%2F2",
-     "sha256": "3e593f171fd02ac1e231c9b0449bc51e59d1dc1656412af4cc35937c56847096"
+     "sha256": "be51b233b74f47412a88e3c94fddbc0c15680a9fbafe5cbcee1e48af04f4f57d"
     }
    ]
   },
@@ -6716,7 +6743,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D%2F3%2F1/versions/896",
-     "sha256": "66bceab7c910e429cb02307116553537d9ac673bd67cb6287a1d222dc3696f39"
+     "sha256": "94a56a5b7e4d6463ec95af404284e53d40ab30dee3f56438f287bc5dc73d5121"
     },
     {
      "from": "2015-01-01",
@@ -6725,7 +6752,7 @@
      "text_as_of": null,
      "units": 4,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D%2F3%2F1/versions/1792",
-     "sha256": "998c7c8243f5f4ce5eed9b37c0f62e64a859863f367720095712359fe45c4bbe"
+     "sha256": "fa92d33c58b8bc167b2d6b4974e88ef8bfdee47e393dadfa63ee77355b50eb8f"
     },
     {
      "from": "2018-10-01",
@@ -6734,7 +6761,7 @@
      "text_as_of": null,
      "units": 4,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D%2F3%2F1",
-     "sha256": "88fc979e52918f7b626c62cd0e04276a30481f5d6f6ea61b4522a35892fd2302"
+     "sha256": "40d0750f917d35dbbb82b6f0e6061ef932ac8585c61657891bdb5390b4eaa9bd"
     }
    ]
   },
@@ -8156,16 +8183,25 @@
      "text_as_of": null,
      "units": 5,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E%2F31%2F4/versions/966",
-     "sha256": "86f7f3bed98409908688adced83717239055733641c29703561da62c077cf160"
+     "sha256": "b63b1c9166a4575480ce117f0286728588de2c05fa633c37e1f8e1025cca1e36"
     },
     {
      "from": "2014-09-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E%2F31%2F4/versions/1554",
+     "sha256": "6df11e94c6e6b85e0137834f8c342b3871f1d127da253e90ab970d3f53679040"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 5,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E%2F31%2F4",
-     "sha256": "9041c694119d44c0473fb45c185cac6cfb9fb61c533ff2ce2222f7b2d3358dcc"
+     "sha256": "f6c53f8cf1afb7755545eb86884154196575103437ddada2be6f79ced35ade0f"
     }
    ]
   },
@@ -10389,7 +10425,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D%2F5%2F2/versions/758",
-     "sha256": "ecdb09a05f6016cacf2a9f3dfd1c905b88a685439c4c8030cd6f0fd6a6b20131"
+     "sha256": "7cb9edaeabb6e3acc846f4afe3ddb7f24d560c2d5fe56852989c0c406570ab02"
     },
     {
      "from": "2013-01-01",
@@ -10398,7 +10434,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D%2F5%2F2/versions/868",
-     "sha256": "da437dfa02035a8869e5fac99e57dbc31f53d5172534389dfef134cac3f8cea2"
+     "sha256": "ce2a161d916fbf55afc9a4e1e75b645d0103c7fbb72d2a4dce18d1d971f5be44"
     },
     {
      "from": "2014-09-01",
@@ -10407,16 +10443,25 @@
      "text_as_of": null,
      "units": 17,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D%2F5%2F2/versions/1518",
-     "sha256": "bea339741ea082476b6545d8ea8532a97e65b8f3162b5c8744dafe235d143d83"
+     "sha256": "c5281d8ab517ab7b254f69f04c6bb5495253a1de616ebc8bc201db4951222803"
     },
     {
      "from": "2017-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 18,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D%2F5%2F2/versions/1912",
+     "sha256": "dd5672d89b029d7363208c43cb6b866722e79f227fa92c2897ebae5666f5281c"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 18,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D%2F5%2F2",
-     "sha256": "7b7fac64c0e6d9d10b6160b70dcd26b8ae099d3b687d6ec39b8fddafe249c6f1"
+     "sha256": "f52a0dd858b41cb91eddc982831e654d9c015990d3224095ab8a5abdb2afa47e"
     }
    ]
   },
@@ -10960,16 +11005,25 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F1/versions/1128",
-     "sha256": "5556504eb0ef02562513fa08aabf2e4e3e8b899816e4b9934b85cd644ce6e0a2"
+     "sha256": "b8540cfc35ef836c410751b9a966be1ea06037ebe907d065545183cab10fdef6"
     },
     {
      "from": "2014-09-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F1/versions/1544",
+     "sha256": "cb84ef3b1adba5fcc8800b9da0fd31d5e2fdeb44452116c3441b001c6b002dfe"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F1",
-     "sha256": "633dde78dcd1c1f7588b65b8fe6274cb3560a3d25d39200e143ff897698aefe5"
+     "sha256": "412c2da87bc4d850c4b4d0a34e577967ef4f48b9c73c52ab4bf25a7a44a2f667"
     }
    ]
   },
@@ -10986,7 +11040,7 @@
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F2/versions/1107",
-     "sha256": "29360718753a5a02ea34439af5ebff05ce0b732846f5b9e6896ecebca732366a"
+     "sha256": "3bdc26b1dc053a56b2c8064e275e585999cc201aa95d039f1f44b5f66c3ba8c6"
     },
     {
      "from": "2014-09-01",
@@ -10995,16 +11049,25 @@
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F2/versions/1524",
-     "sha256": "fccf485864f737ebcbf7600140e3e0754a910fffb64a193cd2e07081cf4ed6cb"
+     "sha256": "80f697e913313067941a6bbc0cffeee47eebf53741f8f3a3966f63e81c6c8607"
     },
     {
      "from": "2017-10-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F2/versions/1957",
+     "sha256": "b0a1a4fbfc51d78993ab31bf51cbc09c1bb8231aaa19ad72215cd102b4033d54"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F2",
-     "sha256": "5cd280aad70770c1f5ffca082d9f527438cd4de39fee8c385ead05deba6defc5"
+     "sha256": "4685612a200e2575d249c783f185e5677f7b2bf1fe06e40239ba13a561f45df9"
     }
    ]
   },
@@ -11056,16 +11119,25 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F4/versions/1084",
-     "sha256": "22fc20a7082f43a285d2acead3aad3dd9345cdc52e1f294fb39fdd26b0da2a80"
+     "sha256": "5dfdff228f68f7e236c720fd783529b89dadfbfd73353c9ad2a70d3eee385577"
     },
     {
      "from": "2014-09-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F4/versions/1526",
+     "sha256": "c081585788bbb74be971f7175c8053dfc451b37a5a981fb15bc6b92044a6a595"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F25%2F4",
-     "sha256": "bff3ef70a8727583f336251965ace9911c2e310067f63071f81cf4f477cb9f17"
+     "sha256": "8614c3c01c8a0facc412d1cc810771a363709cccc3c3340f1c13b095d5fed765"
     }
    ]
   },
@@ -14022,6 +14094,66 @@
      "units": 48,
      "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F8",
      "sha256": "088637d70e97706c37f4eb4c8139fbcd8d94e6d13050ed7688b1a99eae294864"
+    }
+   ]
+  },
+  {
+   "slug": "vi-f-2-pcg-rl",
+   "short": "PCG-RL",
+   "title": "Public Corporate Governance-Richtlinie",
+   "url": "https://gesetze.gl.ch/app/de/texts_of_law/VI-F.2",
+   "versions": [
+    {
+     "from": "2025-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 28,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VI%20F%2F2/versions/2522",
+     "sha256": "c74b955a79ea20068c145d3d81743431621afd50b2bb8a74871a6cc5ad1de2ab"
+    },
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 28,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VI%20F%2F2",
+     "sha256": "790d67aa9e8a6b6263039f78863662af92ca0f72437ef09b904a90950e750010"
+    }
+   ]
+  },
+  {
+   "slug": "viii-e-21-11-selbstbestimmungs-und-teilhabeforderungsgesetz-seteg",
+   "short": "Selbstbestimmungs- und Teilhabeförderungsgesetz, SeTeG",
+   "title": "Gesetz zur Förderung der Selbstbestimmung und Teilhabe von Menschen mit Behinderungen",
+   "url": "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.11",
+   "versions": [
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 29,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F11",
+     "sha256": "6ccac19d2dc79dbd035ab89c4dd9f835103c43f2aa765efbbd65885ffe18d3ca"
+    }
+   ]
+  },
+  {
+   "slug": "viii-e-21-12-selbstbestimmungs-und-teilhabeforderungsverordnung-setev",
+   "short": "Selbstbestimmungs- und Teilhabeförderungsverordnung, SeTeV",
+   "title": "Verordnung zum Gesetz zur Förderung der Selbstbestimmung und Teilhabe von Menschen mit Behinderungen",
+   "url": "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.12",
+   "versions": [
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 26,
+     "source_url": "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E%2F21%2F12",
+     "sha256": "c82edbe7d9eb817dc9906db736a6634a681902997229cda562e99e3bf43b30f5"
     }
    ]
   }

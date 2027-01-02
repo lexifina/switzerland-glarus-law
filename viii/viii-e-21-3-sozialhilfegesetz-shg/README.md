@@ -1,6 +1,6 @@
 # Gesetz über die öffentliche Sozialhilfe
 
-Sozialhilfegesetz; SHG · 7 versions, from 2013-01-01 (latest in force: 2025-01-01) · <https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3>
+Sozialhilfegesetz; SHG · 8 versions, from 2013-01-01 (latest in force: 2027-01-01) · <https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -45,15 +45,12 @@ Sozialhilfegesetz; SHG · 7 versions, from 2013-01-01 (latest in force: 2025-01-
 | Art. 37 | [art-037.md](art-037.md) | 1 | 2013-08-01 |
 | Art. 38 | [art-038.md](art-038.md) | 1 | 2023-01-01 |
 | Art. 39 | [art-039.md](art-039.md) | 2 | 2023-01-01 |
-| Art. 39a | [art-039a.md](art-039a.md) | 0 |  |
-| Art. 39b | [art-039b.md](art-039b.md) | 1 | 2014-09-01 |
-| Art. 39c | [art-039c.md](art-039c.md) | 0 |  |
-| Art. 39d | [art-039d.md](art-039d.md) | 2 | 2023-01-01 |
+| Art. 39a–39d | [art-039a039d.md](art-039a039d.md) | 1 | 2027-01-01 |
 | Art. 40 | [art-040.md](art-040.md) | 1 | 2025-01-01 |
 | Art. 41 | [art-041.md](art-041.md) | 1 | 2025-01-01 |
 | Art. 42 | [art-042.md](art-042.md) | 1 | 2025-01-01 |
-| Art. 43 | [art-043.md](art-043.md) | 1 | 2023-01-01 |
-| Art. 44 | [art-044.md](art-044.md) | 0 |  |
+| Art. 43 | [art-043.md](art-043.md) | 2 | 2027-01-01 |
+| Art. 44 | [art-044.md](art-044.md) | 1 | 2027-01-01 |
 | Art. 45 | [art-045.md](art-045.md) | 0 |  |
 | Art. 46 | [art-046.md](art-046.md) | 0 |  |
 | Art. 47 | [art-047.md](art-047.md) | 0 |  |
